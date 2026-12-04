@@ -1,0 +1,23 @@
+{
+  "slug": "t-shirt",
+  "model": "gpt-image-2.6-sunburst",
+  "quality": "low",
+  "size": "1024x1536",
+  "key": "green",
+  "background": "opaque",
+  "generatedAt": "2026-12-04T14:58:44.851Z",
+  "usage": {
+    "input_tokens": 212,
+    "input_tokens_details": {
+      "image_tokens": 0,
+      "text_tokens": 212
+    },
+    "output_tokens": 664,
+    "output_tokens_details": {
+      "image_tokens": 664,
+      "text_tokens": 0
+    },
+    "total_tokens": 876
+  },
+  "prompt": "A single plain white crew-neck T-shirt laid perfectly flat and smooth on a plain, light grey surface, photographed from directly above, with a large rectangular print area centred on the chest. Nothing else is in the frame. The rectangular print area on the front of the T-shirt shows ONLY a perfectly flat, uniform, solid, fully opaque chroma-key green (#00FF00) fill covering its entire area edge to edge, like a green screen prepared for compositing. There is no content, interface, text, icon, pattern, gradient, reflection, glare or shadow on the rectangular print area on the front of the T-shirt. The whole rectangular print area on the front of the T-shirt is unobstructed and entirely inside the frame, with all four of its corners visible. Nothing else in the image is green. A clean, minimal, uncluttered composition with plenty of empty space. Photorealistic product photography with soft, even light. No logos, no brand names and no text anywhere in the image."
+}

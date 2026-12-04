@@ -460,6 +460,1846 @@
         "width": 480,
         "height": 720
       }
+    },
+    {
+      "slug": "business-card",
+      "title": "Business card",
+      "description": "A business card on a small stack, on a plain grey surface.",
+      "category": "print",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "scene": "/templates/business-card/scene.webp",
+      "matte": {
+        "src": "/templates/business-card/matte.png",
+        "x": 408,
+        "y": 238,
+        "width": 782,
+        "height": 547
+      },
+      "quad": [
+        [
+          413.05,
+          385.34
+        ],
+        [
+          1092.1,
+          242.65
+        ],
+        [
+          1184.68,
+          634.33
+        ],
+        [
+          504.03,
+          780.41
+        ]
+      ],
+      "aspect": 1.7214,
+      "surface": {
+        "width": 696,
+        "height": 405
+      },
+      "placeholder": "/templates/business-card/placeholder.webp",
+      "thumb": {
+        "src": "/templates/business-card/thumb.webp",
+        "width": 720,
+        "height": 480
+      }
+    },
+    {
+      "slug": "postcard",
+      "title": "Postcard",
+      "description": "A postcard lying on a plain linen tablecloth.",
+      "category": "print",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "scene": "/templates/postcard/scene.webp",
+      "matte": {
+        "src": "/templates/postcard/matte.png",
+        "x": 204,
+        "y": 127,
+        "width": 1139,
+        "height": 763
+      },
+      "quad": [
+        [
+          203.56,
+          237.69
+        ],
+        [
+          1273.33,
+          126.77
+        ],
+        [
+          1339.28,
+          783.05
+        ],
+        [
+          268.07,
+          889.53
+        ]
+      ],
+      "aspect": 1.6371,
+      "surface": {
+        "width": 1076,
+        "height": 660
+      },
+      "placeholder": "/templates/postcard/placeholder.webp",
+      "thumb": {
+        "src": "/templates/postcard/thumb.webp",
+        "width": 720,
+        "height": 480
+      }
+    },
+    {
+      "slug": "flyer-in-hand",
+      "title": "Flyer in hand",
+      "description": "A hand holding a flyer against a plain studio backdrop.",
+      "category": "print",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "scene": "/templates/flyer-in-hand/scene.webp",
+      "matte": {
+        "src": "/templates/flyer-in-hand/matte.png",
+        "x": 163,
+        "y": 249,
+        "width": 697,
+        "height": 965
+      },
+      "quad": [
+        [
+          169,
+          251
+        ],
+        [
+          855,
+          251
+        ],
+        [
+          855,
+          1208
+        ],
+        [
+          167.99,
+          1208
+        ]
+      ],
+      "aspect": 0.7173,
+      "surface": {
+        "width": 687,
+        "height": 957
+      },
+      "placeholder": "/templates/flyer-in-hand/placeholder.webp",
+      "thumb": {
+        "src": "/templates/flyer-in-hand/thumb.webp",
+        "width": 480,
+        "height": 720
+      }
+    },
+    {
+      "slug": "poster-on-wall",
+      "title": "Poster on a concrete wall",
+      "description": "A paper poster pasted flat on a plain concrete wall.",
+      "category": "print",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "scene": "/templates/poster-on-wall/scene.webp",
+      "matte": {
+        "src": "/templates/poster-on-wall/matte.png",
+        "x": 100,
+        "y": 184,
+        "width": 824,
+        "height": 1165
+      },
+      "quad": [
+        [
+          106,
+          190
+        ],
+        [
+          918,
+          190
+        ],
+        [
+          918,
+          1343
+        ],
+        [
+          106,
+          1343
+        ]
+      ],
+      "aspect": 0.7042,
+      "surface": {
+        "width": 812,
+        "height": 1153
+      },
+      "placeholder": "/templates/poster-on-wall/placeholder.webp",
+      "thumb": {
+        "src": "/templates/poster-on-wall/thumb.webp",
+        "width": 480,
+        "height": 720
+      }
+    },
+    {
+      "slug": "magazine",
+      "title": "Magazine on a table",
+      "description": "A closed magazine lying on a plain white table.",
+      "category": "print",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "scene": "/templates/magazine/scene.webp",
+      "matte": {
+        "src": "/templates/magazine/matte.png",
+        "x": 306,
+        "y": 43,
+        "width": 933,
+        "height": 921
+      },
+      "quad": [
+        [
+          310.33,
+          165.14
+        ],
+        [
+          965.98,
+          43.53
+        ],
+        [
+          1235.4,
+          807.08
+        ],
+        [
+          502.58,
+          963.06
+        ]
+      ],
+      "aspect": 0.8358,
+      "surface": {
+        "width": 749,
+        "height": 821
+      },
+      "placeholder": "/templates/magazine/placeholder.webp",
+      "thumb": {
+        "src": "/templates/magazine/thumb.webp",
+        "width": 720,
+        "height": 480
+      }
+    },
+    {
+      "slug": "hardcover-book",
+      "title": "Hardcover book",
+      "description": "A hardcover book standing upright against a plain wall.",
+      "category": "print",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "scene": "/templates/hardcover-book/scene.webp",
+      "matte": {
+        "src": "/templates/hardcover-book/matte.png",
+        "x": 225,
+        "y": 277,
+        "width": 630,
+        "height": 1026
+      },
+      "quad": [
+        [
+          234.37,
+          277.66
+        ],
+        [
+          851.47,
+          331.91
+        ],
+        [
+          848,
+          1240.75
+        ],
+        [
+          230.99,
+          1302.86
+        ]
+      ],
+      "aspect": 0.684,
+      "surface": {
+        "width": 620,
+        "height": 1025
+      },
+      "placeholder": "/templates/hardcover-book/placeholder.webp",
+      "thumb": {
+        "src": "/templates/hardcover-book/thumb.webp",
+        "width": 480,
+        "height": 720
+      }
+    },
+    {
+      "slug": "paperback-in-hand",
+      "title": "Paperback in hand",
+      "description": "A hand holding a paperback book against a plain studio backdrop.",
+      "category": "print",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "scene": "/templates/paperback-in-hand/scene.webp",
+      "matte": {
+        "src": "/templates/paperback-in-hand/matte.png",
+        "x": 226,
+        "y": 333,
+        "width": 590,
+        "height": 855
+      },
+      "quad": [
+        [
+          230.99,
+          334
+        ],
+        [
+          813,
+          334
+        ],
+        [
+          813,
+          1185.99
+        ],
+        [
+          232.01,
+          1187.06
+        ]
+      ],
+      "aspect": 0.6821,
+      "surface": {
+        "width": 582,
+        "height": 853
+      },
+      "placeholder": "/templates/paperback-in-hand/placeholder.webp",
+      "thumb": {
+        "src": "/templates/paperback-in-hand/thumb.webp",
+        "width": 480,
+        "height": 720
+      }
+    },
+    {
+      "slug": "record-sleeve",
+      "title": "Record sleeve",
+      "description": "A square record sleeve leaning against a plain wall.",
+      "category": "print",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "scene": "/templates/record-sleeve/scene.webp",
+      "matte": {
+        "src": "/templates/record-sleeve/matte.png",
+        "x": 159,
+        "y": 173,
+        "width": 704,
+        "height": 691
+      },
+      "quad": [
+        [
+          160.06,
+          201.58
+        ],
+        [
+          826.31,
+          176.14
+        ],
+        [
+          860.68,
+          832.64
+        ],
+        [
+          197.62,
+          865.18
+        ]
+      ],
+      "aspect": 1.0066,
+      "surface": {
+        "width": 667,
+        "height": 665
+      },
+      "placeholder": "/templates/record-sleeve/placeholder.webp",
+      "thumb": {
+        "src": "/templates/record-sleeve/thumb.webp",
+        "width": 720,
+        "height": 720
+      }
+    },
+    {
+      "slug": "menu-card",
+      "title": "Menu card",
+      "description": "A menu card lying on a white marble table.",
+      "category": "print",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "scene": "/templates/menu-card/scene.webp",
+      "matte": {
+        "src": "/templates/menu-card/matte.png",
+        "x": 120,
+        "y": 128,
+        "width": 769,
+        "height": 1284
+      },
+      "quad": [
+        [
+          123.58,
+          220.61
+        ],
+        [
+          715.4,
+          129.29
+        ],
+        [
+          885.29,
+          1317.26
+        ],
+        [
+          287.35,
+          1410.37
+        ]
+      ],
+      "aspect": 0.5014,
+      "surface": {
+        "width": 605,
+        "height": 1201
+      },
+      "placeholder": "/templates/menu-card/placeholder.webp",
+      "thumb": {
+        "src": "/templates/menu-card/thumb.webp",
+        "width": 480,
+        "height": 720
+      }
+    },
+    {
+      "slug": "instant-photo",
+      "title": "Instant photo",
+      "description": "An instant photo print lying on a plain surface.",
+      "category": "print",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "scene": "/templates/instant-photo/scene.webp",
+      "matte": {
+        "src": "/templates/instant-photo/matte.png",
+        "x": 242,
+        "y": 202,
+        "width": 523,
+        "height": 517
+      },
+      "quad": [
+        [
+          243.17,
+          237.13
+        ],
+        [
+          728.86,
+          204.61
+        ],
+        [
+          761.24,
+          685.09
+        ],
+        [
+          276.43,
+          717.02
+        ]
+      ],
+      "aspect": 1.0106,
+      "surface": {
+        "width": 487,
+        "height": 482
+      },
+      "placeholder": "/templates/instant-photo/placeholder.webp",
+      "thumb": {
+        "src": "/templates/instant-photo/thumb.webp",
+        "width": 720,
+        "height": 720
+      }
+    },
+    {
+      "slug": "greeting-card",
+      "title": "Greeting card",
+      "description": "A folded greeting card standing on a plain white table.",
+      "category": "stationery",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "scene": "/templates/greeting-card/scene.webp",
+      "matte": {
+        "src": "/templates/greeting-card/matte.png",
+        "x": 475,
+        "y": 125,
+        "width": 586,
+        "height": 828
+      },
+      "quad": [
+        [
+          479,
+          159.03
+        ],
+        [
+          1056.1,
+          128.41
+        ],
+        [
+          1041.05,
+          890.45
+        ],
+        [
+          479,
+          947.61
+        ]
+      ],
+      "aspect": 0.7395,
+      "surface": {
+        "width": 578,
+        "height": 789
+      },
+      "placeholder": "/templates/greeting-card/placeholder.webp",
+      "thumb": {
+        "src": "/templates/greeting-card/thumb.webp",
+        "width": 720,
+        "height": 480
+      }
+    },
+    {
+      "slug": "letter-on-desk",
+      "title": "Letter on a desk",
+      "description": "A sheet of A4 paper lying on a plain oak desk.",
+      "category": "stationery",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "scene": "/templates/letter-on-desk/scene.webp",
+      "matte": {
+        "src": "/templates/letter-on-desk/matte.png",
+        "x": 93,
+        "y": 180,
+        "width": 830,
+        "height": 1143
+      },
+      "quad": [
+        [
+          93.06,
+          216.94
+        ],
+        [
+          871.85,
+          180.2
+        ],
+        [
+          922.8,
+          1286.81
+        ],
+        [
+          139.12,
+          1322.43
+        ]
+      ],
+      "aspect": 0.7063,
+      "surface": {
+        "width": 784,
+        "height": 1108
+      },
+      "placeholder": "/templates/letter-on-desk/placeholder.webp",
+      "thumb": {
+        "src": "/templates/letter-on-desk/thumb.webp",
+        "width": 480,
+        "height": 720
+      }
+    },
+    {
+      "slug": "envelope",
+      "title": "Envelope",
+      "description": "The front of an envelope on a plain grey surface.",
+      "category": "stationery",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "scene": "/templates/envelope/scene.webp",
+      "matte": {
+        "src": "/templates/envelope/matte.png",
+        "x": 211,
+        "y": 166,
+        "width": 1120,
+        "height": 679
+      },
+      "quad": [
+        [
+          216.62,
+          263.11
+        ],
+        [
+          1278.75,
+          171.34
+        ],
+        [
+          1325.19,
+          749.86
+        ],
+        [
+          266.13,
+          839.63
+        ]
+      ],
+      "aspect": 1.8368,
+      "surface": {
+        "width": 1066,
+        "height": 580
+      },
+      "placeholder": "/templates/envelope/placeholder.webp",
+      "thumb": {
+        "src": "/templates/envelope/thumb.webp",
+        "width": 720,
+        "height": 480
+      }
+    },
+    {
+      "slug": "notebook",
+      "title": "Notebook",
+      "description": "A closed notebook lying on a plain white desk.",
+      "category": "stationery",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "scene": "/templates/notebook/scene.webp",
+      "matte": {
+        "src": "/templates/notebook/matte.png",
+        "x": 410,
+        "y": 72,
+        "width": 711,
+        "height": 888
+      },
+      "quad": [
+        [
+          414.46,
+          149.85
+        ],
+        [
+          995.11,
+          72.8
+        ],
+        [
+          1120.94,
+          870.33
+        ],
+        [
+          513.87,
+          957.82
+        ]
+      ],
+      "aspect": 0.7354,
+      "surface": {
+        "width": 613,
+        "height": 814
+      },
+      "placeholder": "/templates/notebook/placeholder.webp",
+      "thumb": {
+        "src": "/templates/notebook/thumb.webp",
+        "width": 720,
+        "height": 480
+      }
+    },
+    {
+      "slug": "product-box",
+      "title": "Product box",
+      "description": "A retail box standing against a plain studio backdrop.",
+      "category": "packaging",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "scene": "/templates/product-box/scene.webp",
+      "matte": {
+        "src": "/templates/product-box/matte.png",
+        "x": 331,
+        "y": 136,
+        "width": 452,
+        "height": 798
+      },
+      "quad": [
+        [
+          335,
+          168.64
+        ],
+        [
+          779.94,
+          138.04
+        ],
+        [
+          777.38,
+          880.08
+        ],
+        [
+          335,
+          930.85
+        ]
+      ],
+      "aspect": 0.5956,
+      "surface": {
+        "width": 446,
+        "height": 762
+      },
+      "placeholder": "/templates/product-box/placeholder.webp",
+      "thumb": {
+        "src": "/templates/product-box/thumb.webp",
+        "width": 720,
+        "height": 720
+      }
+    },
+    {
+      "slug": "shipping-box",
+      "title": "Shipping box",
+      "description": "A cardboard shipping box on a plain concrete floor.",
+      "category": "packaging",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "scene": "/templates/shipping-box/scene.webp",
+      "matte": {
+        "src": "/templates/shipping-box/matte.png",
+        "x": 403,
+        "y": 201,
+        "width": 876,
+        "height": 751
+      },
+      "quad": [
+        [
+          402.59,
+          275.93
+        ],
+        [
+          1275.75,
+          204.29
+        ],
+        [
+          1262.2,
+          848.07
+        ],
+        [
+          404.01,
+          952.44
+        ]
+      ],
+      "aspect": 1.328,
+      "surface": {
+        "width": 876,
+        "height": 677
+      },
+      "placeholder": "/templates/shipping-box/placeholder.webp",
+      "thumb": {
+        "src": "/templates/shipping-box/thumb.webp",
+        "width": 720,
+        "height": 480
+      }
+    },
+    {
+      "slug": "pizza-box",
+      "title": "Pizza box",
+      "description": "A closed pizza box lying on a plain white table.",
+      "category": "packaging",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "scene": "/templates/pizza-box/scene.webp",
+      "matte": {
+        "src": "/templates/pizza-box/matte.png",
+        "x": 80,
+        "y": 133,
+        "width": 837,
+        "height": 728
+      },
+      "quad": [
+        [
+          79.76,
+          231.17
+        ],
+        [
+          776.27,
+          135.25
+        ],
+        [
+          918.58,
+          754.01
+        ],
+        [
+          188.8,
+          861.18
+        ]
+      ],
+      "aspect": 1.1236,
+      "surface": {
+        "width": 738,
+        "height": 639
+      },
+      "placeholder": "/templates/pizza-box/placeholder.webp",
+      "thumb": {
+        "src": "/templates/pizza-box/thumb.webp",
+        "width": 720,
+        "height": 720
+      }
+    },
+    {
+      "slug": "shopping-bag",
+      "title": "Paper shopping bag",
+      "description": "A paper shopping bag standing against a plain wall.",
+      "category": "packaging",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "scene": "/templates/shopping-bag/scene.webp",
+      "matte": {
+        "src": "/templates/shopping-bag/matte.png",
+        "x": 207,
+        "y": 522,
+        "width": 533,
+        "height": 767
+      },
+      "quad": [
+        [
+          221.12,
+          525.89
+        ],
+        [
+          738.24,
+          555.06
+        ],
+        [
+          727.08,
+          1287.18
+        ],
+        [
+          210.35,
+          1228.65
+        ]
+      ],
+      "aspect": 0.7325,
+      "surface": {
+        "width": 520,
+        "height": 732
+      },
+      "placeholder": "/templates/shopping-bag/placeholder.webp",
+      "thumb": {
+        "src": "/templates/shopping-bag/thumb.webp",
+        "width": 480,
+        "height": 720
+      }
+    },
+    {
+      "slug": "t-shirt",
+      "title": "T-shirt, flat lay",
+      "description": "A white T-shirt laid flat, with a print area on the chest.",
+      "category": "apparel",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "scene": "/templates/t-shirt/scene.webp",
+      "matte": {
+        "src": "/templates/t-shirt/matte.png",
+        "x": 285,
+        "y": 493,
+        "width": 457,
+        "height": 586
+      },
+      "quad": [
+        [
+          287,
+          496
+        ],
+        [
+          738,
+          496
+        ],
+        [
+          738,
+          1078
+        ],
+        [
+          287,
+          1078
+        ]
+      ],
+      "aspect": 0.7749,
+      "surface": {
+        "width": 451,
+        "height": 582
+      },
+      "placeholder": "/templates/t-shirt/placeholder.webp",
+      "thumb": {
+        "src": "/templates/t-shirt/thumb.webp",
+        "width": 480,
+        "height": 720
+      }
+    },
+    {
+      "slug": "tote-bag",
+      "title": "Tote bag",
+      "description": "A canvas tote bag hanging on a plain wall.",
+      "category": "apparel",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "scene": "/templates/tote-bag/scene.webp",
+      "matte": {
+        "src": "/templates/tote-bag/matte.png",
+        "x": 240,
+        "y": 737,
+        "width": 545,
+        "height": 459
+      },
+      "quad": [
+        [
+          242,
+          741
+        ],
+        [
+          783,
+          741
+        ],
+        [
+          783,
+          1195
+        ],
+        [
+          242,
+          1195
+        ]
+      ],
+      "aspect": 1.1916,
+      "surface": {
+        "width": 541,
+        "height": 454
+      },
+      "placeholder": "/templates/tote-bag/placeholder.webp",
+      "thumb": {
+        "src": "/templates/tote-bag/thumb.webp",
+        "width": 480,
+        "height": 720
+      }
+    },
+    {
+      "slug": "canvas-print",
+      "title": "Canvas print",
+      "description": "A canvas print leaning against a plain white wall.",
+      "category": "home",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "scene": "/templates/canvas-print/scene.webp",
+      "matte": {
+        "src": "/templates/canvas-print/matte.png",
+        "x": 141,
+        "y": 279,
+        "width": 762,
+        "height": 1037
+      },
+      "quad": [
+        [
+          144.32,
+          280.68
+        ],
+        [
+          850.45,
+          310.94
+        ],
+        [
+          899.75,
+          1258.98
+        ],
+        [
+          189.96,
+          1315.2
+        ]
+      ],
+      "aspect": 0.7338,
+      "surface": {
+        "width": 712,
+        "height": 1036
+      },
+      "placeholder": "/templates/canvas-print/placeholder.webp",
+      "thumb": {
+        "src": "/templates/canvas-print/thumb.webp",
+        "width": 480,
+        "height": 720
+      }
+    },
+    {
+      "slug": "framed-print-landscape",
+      "title": "Framed print, landscape",
+      "description": "A landscape print with a white mat in an oak frame on a plain wall.",
+      "category": "home",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "scene": "/templates/framed-print-landscape/scene.webp",
+      "matte": {
+        "src": "/templates/framed-print-landscape/matte.png",
+        "x": 359,
+        "y": 266,
+        "width": 815,
+        "height": 492
+      },
+      "quad": [
+        [
+          360,
+          267
+        ],
+        [
+          1170,
+          267
+        ],
+        [
+          1170,
+          757
+        ],
+        [
+          360,
+          757
+        ]
+      ],
+      "aspect": 1.6531,
+      "surface": {
+        "width": 810,
+        "height": 490
+      },
+      "placeholder": "/templates/framed-print-landscape/placeholder.webp",
+      "thumb": {
+        "src": "/templates/framed-print-landscape/thumb.webp",
+        "width": 720,
+        "height": 480
+      }
+    },
+    {
+      "slug": "cushion",
+      "title": "Cushion",
+      "description": "A square cushion on a plain grey sofa.",
+      "category": "home",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "scene": "/templates/cushion/scene.webp",
+      "matte": {
+        "src": "/templates/cushion/matte.png",
+        "x": 99,
+        "y": 106,
+        "width": 825,
+        "height": 801
+      },
+      "quad": [
+        [
+          108.06,
+          110
+        ],
+        [
+          914.93,
+          110
+        ],
+        [
+          920.11,
+          903
+        ],
+        [
+          102.89,
+          903
+        ]
+      ],
+      "aspect": 1.0237,
+      "surface": {
+        "width": 817,
+        "height": 793
+      },
+      "placeholder": "/templates/cushion/placeholder.webp",
+      "thumb": {
+        "src": "/templates/cushion/thumb.webp",
+        "width": 720,
+        "height": 720
+      }
+    },
+    {
+      "slug": "rug",
+      "title": "Rug",
+      "description": "A rectangular rug on an oak floor, seen from above.",
+      "category": "home",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "scene": "/templates/rug/scene.webp",
+      "matte": {
+        "src": "/templates/rug/matte.png",
+        "x": 87,
+        "y": 40,
+        "width": 1345,
+        "height": 943
+      },
+      "quad": [
+        [
+          87.35,
+          156.19
+        ],
+        [
+          1353.43,
+          40.46
+        ],
+        [
+          1432.36,
+          867.75
+        ],
+        [
+          160.22,
+          982.32
+        ]
+      ],
+      "aspect": 1.5349,
+      "surface": {
+        "width": 1277,
+        "height": 831
+      },
+      "placeholder": "/templates/rug/placeholder.webp",
+      "thumb": {
+        "src": "/templates/rug/thumb.webp",
+        "width": 720,
+        "height": 480
+      }
+    },
+    {
+      "slug": "shop-sign",
+      "title": "Shop sign",
+      "description": "A sign board above the door of a plain white shopfront.",
+      "category": "signage",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "scene": "/templates/shop-sign/scene.webp",
+      "matte": {
+        "src": "/templates/shop-sign/matte.png",
+        "x": 94,
+        "y": 27,
+        "width": 1349,
+        "height": 236
+      },
+      "quad": [
+        [
+          100,
+          33
+        ],
+        [
+          1437,
+          33
+        ],
+        [
+          1437,
+          258
+        ],
+        [
+          100,
+          258
+        ]
+      ],
+      "aspect": 5.9422,
+      "surface": {
+        "width": 1337,
+        "height": 225
+      },
+      "placeholder": "/templates/shop-sign/placeholder.webp",
+      "thumb": {
+        "src": "/templates/shop-sign/thumb.webp",
+        "width": 720,
+        "height": 480
+      }
+    },
+    {
+      "slug": "sidewalk-sign",
+      "title": "Sidewalk sign",
+      "description": "An A-frame sign on a plain stone pavement.",
+      "category": "signage",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "scene": "/templates/sidewalk-sign/scene.webp",
+      "matte": {
+        "src": "/templates/sidewalk-sign/matte.png",
+        "x": 216,
+        "y": 398,
+        "width": 535,
+        "height": 741
+      },
+      "quad": [
+        [
+          295.86,
+          400
+        ],
+        [
+          751.28,
+          400
+        ],
+        [
+          686.73,
+          1139.29
+        ],
+        [
+          215.94,
+          1096.68
+        ]
+      ],
+      "aspect": 0.6717,
+      "surface": {
+        "width": 473,
+        "height": 742
+      },
+      "placeholder": "/templates/sidewalk-sign/placeholder.webp",
+      "thumb": {
+        "src": "/templates/sidewalk-sign/thumb.webp",
+        "width": 480,
+        "height": 720
+      }
+    },
+    {
+      "slug": "roll-up-banner",
+      "title": "Roll-up banner",
+      "description": "A roll-up banner stand in an empty room.",
+      "category": "signage",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "scene": "/templates/roll-up-banner/scene.webp",
+      "matte": {
+        "src": "/templates/roll-up-banner/matte.png",
+        "x": 261,
+        "y": 98,
+        "width": 515,
+        "height": 1301
+      },
+      "quad": [
+        [
+          271.87,
+          134.94
+        ],
+        [
+          773.44,
+          102.01
+        ],
+        [
+          771.13,
+          1394.38
+        ],
+        [
+          265.38,
+          1345.7
+        ]
+      ],
+      "aspect": 0.4137,
+      "surface": {
+        "width": 508,
+        "height": 1292
+      },
+      "placeholder": "/templates/roll-up-banner/placeholder.webp",
+      "thumb": {
+        "src": "/templates/roll-up-banner/thumb.webp",
+        "width": 480,
+        "height": 720
+      }
+    },
+    {
+      "slug": "bus-shelter",
+      "title": "Bus shelter poster",
+      "description": "A poster panel in a bus shelter on an empty street.",
+      "category": "outdoor",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "scene": "/templates/bus-shelter/scene.webp",
+      "matte": {
+        "src": "/templates/bus-shelter/matte.png",
+        "x": 215,
+        "y": 259,
+        "width": 326,
+        "height": 577
+      },
+      "quad": [
+        [
+          221,
+          263.64
+        ],
+        [
+          535,
+          284.36
+        ],
+        [
+          535,
+          816.44
+        ],
+        [
+          221,
+          832.3
+        ]
+      ],
+      "aspect": 0.5695,
+      "surface": {
+        "width": 315,
+        "height": 569
+      },
+      "placeholder": "/templates/bus-shelter/placeholder.webp",
+      "thumb": {
+        "src": "/templates/bus-shelter/thumb.webp",
+        "width": 720,
+        "height": 480
+      }
+    },
+    {
+      "slug": "building-banner",
+      "title": "Building banner",
+      "description": "A tall banner on a plain concrete building against the sky.",
+      "category": "outdoor",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "scene": "/templates/building-banner/scene.webp",
+      "matte": {
+        "src": "/templates/building-banner/matte.png",
+        "x": 189,
+        "y": 112,
+        "width": 653,
+        "height": 1334
+      },
+      "quad": [
+        [
+          208.01,
+          115.62
+        ],
+        [
+          815.96,
+          167.29
+        ],
+        [
+          836.3,
+          1440.15
+        ],
+        [
+          194.94,
+          1439
+        ]
+      ],
+      "aspect": 0.492,
+      "surface": {
+        "width": 641,
+        "height": 1323
+      },
+      "placeholder": "/templates/building-banner/placeholder.webp",
+      "thumb": {
+        "src": "/templates/building-banner/thumb.webp",
+        "width": 480,
+        "height": 720
+      }
+    },
+    {
+      "slug": "box-truck",
+      "title": "Box truck",
+      "description": "A white box truck parked on an empty street.",
+      "category": "outdoor",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "scene": "/templates/box-truck/scene.webp",
+      "matte": {
+        "src": "/templates/box-truck/matte.png",
+        "x": 63,
+        "y": 214,
+        "width": 1086,
+        "height": 464
+      },
+      "quad": [
+        [
+          70.01,
+          220
+        ],
+        [
+          1143.46,
+          220
+        ],
+        [
+          1141.99,
+          672.28
+        ],
+        [
+          68.88,
+          671
+        ]
+      ],
+      "aspect": 2.3776,
+      "surface": {
+        "width": 1073,
+        "height": 452
+      },
+      "placeholder": "/templates/box-truck/placeholder.webp",
+      "thumb": {
+        "src": "/templates/box-truck/thumb.webp",
+        "width": 720,
+        "height": 480
+      }
+    },
+    {
+      "slug": "hardcover-book-cutout",
+      "title": "Hardcover book, cutout",
+      "description": "A hardcover book, cut out on a transparent background.",
+      "category": "print",
+      "width": 1017,
+      "height": 1505,
+      "transparent": true,
+      "scene": "/templates/hardcover-book-cutout/scene.webp",
+      "matte": {
+        "src": "/templates/hardcover-book-cutout/matte.png",
+        "x": 122,
+        "y": 60,
+        "width": 863,
+        "height": 1411
+      },
+      "quad": [
+        [
+          128,
+          108.58
+        ],
+        [
+          985,
+          61.989999999999995
+        ],
+        [
+          985,
+          1385.65
+        ],
+        [
+          128,
+          1472.19
+        ]
+      ],
+      "aspect": 0.6422,
+      "surface": {
+        "width": 861,
+        "height": 1364
+      },
+      "placeholder": "/templates/hardcover-book-cutout/placeholder.webp",
+      "thumb": {
+        "src": "/templates/hardcover-book-cutout/thumb.webp",
+        "width": 487,
+        "height": 720
+      }
+    },
+    {
+      "slug": "magazine-cutout",
+      "title": "Magazine, cutout",
+      "description": "A magazine, cut out on a transparent background.",
+      "category": "print",
+      "width": 1002,
+      "height": 1437,
+      "transparent": true,
+      "scene": "/templates/magazine-cutout/scene.webp",
+      "matte": {
+        "src": "/templates/magazine-cutout/matte.png",
+        "x": 58,
+        "y": 58,
+        "width": 886,
+        "height": 1347
+      },
+      "quad": [
+        [
+          63.06999999999999,
+          181.32
+        ],
+        [
+          939.9,
+          62.239999999999995
+        ],
+        [
+          908.33,
+          1284.43
+        ],
+        [
+          75.68,
+          1409.33
+        ]
+      ],
+      "aspect": 0.7022,
+      "surface": {
+        "width": 885,
+        "height": 1228
+      },
+      "placeholder": "/templates/magazine-cutout/placeholder.webp",
+      "thumb": {
+        "src": "/templates/magazine-cutout/thumb.webp",
+        "width": 502,
+        "height": 720
+      }
+    },
+    {
+      "slug": "business-card-cutout",
+      "title": "Business card, cutout",
+      "description": "A business card, cut out on a transparent background.",
+      "category": "print",
+      "width": 1475,
+      "height": 850,
+      "transparent": true,
+      "scene": "/templates/business-card-cutout/scene.webp",
+      "matte": {
+        "src": "/templates/business-card-cutout/matte.png",
+        "x": 31,
+        "y": 31,
+        "width": 1410,
+        "height": 776
+      },
+      "quad": [
+        [
+          183.5,
+          30.099999999999994
+        ],
+        [
+          1437.54,
+          220.26999999999998
+        ],
+        [
+          1300.24,
+          803.79
+        ],
+        [
+          30.340000000000003,
+          603.07
+        ]
+      ],
+      "aspect": 2.1407,
+      "surface": {
+        "width": 1286,
+        "height": 599
+      },
+      "placeholder": "/templates/business-card-cutout/placeholder.webp",
+      "thumb": {
+        "src": "/templates/business-card-cutout/thumb.webp",
+        "width": 720,
+        "height": 415
+      }
+    },
+    {
+      "slug": "record-sleeve-cutout",
+      "title": "Record sleeve, cutout",
+      "description": "A square record sleeve, cut out on a transparent background.",
+      "category": "print",
+      "width": 895,
+      "height": 1014,
+      "transparent": true,
+      "scene": "/templates/record-sleeve-cutout/scene.webp",
+      "matte": {
+        "src": "/templates/record-sleeve-cutout/matte.png",
+        "x": 20,
+        "y": 20,
+        "width": 855,
+        "height": 974
+      },
+      "quad": [
+        [
+          20,
+          17.57
+        ],
+        [
+          873.23,
+          98.89
+        ],
+        [
+          875.05,
+          917.22
+        ],
+        [
+          20,
+          997.48
+        ]
+      ],
+      "aspect": 0.9892,
+      "surface": {
+        "width": 859,
+        "height": 980
+      },
+      "placeholder": "/templates/record-sleeve-cutout/placeholder.webp",
+      "thumb": {
+        "src": "/templates/record-sleeve-cutout/thumb.webp",
+        "width": 636,
+        "height": 720
+      }
+    },
+    {
+      "slug": "greeting-card-cutout",
+      "title": "Greeting card, cutout",
+      "description": "A folded greeting card, cut out on a transparent background.",
+      "category": "stationery",
+      "width": 677,
+      "height": 1017,
+      "transparent": true,
+      "scene": "/templates/greeting-card-cutout/scene.webp",
+      "matte": {
+        "src": "/templates/greeting-card-cutout/matte.png",
+        "x": 20,
+        "y": 69,
+        "width": 636,
+        "height": 928
+      },
+      "quad": [
+        [
+          20,
+          107.03
+        ],
+        [
+          656.48,
+          68.76
+        ],
+        [
+          653.28,
+          926.17
+        ],
+        [
+          20,
+          998.18
+        ]
+      ],
+      "aspect": 0.731,
+      "surface": {
+        "width": 638,
+        "height": 891
+      },
+      "placeholder": "/templates/greeting-card-cutout/placeholder.webp",
+      "thumb": {
+        "src": "/templates/greeting-card-cutout/thumb.webp",
+        "width": 479,
+        "height": 720
+      }
+    },
+    {
+      "slug": "product-box-cutout",
+      "title": "Product box, cutout",
+      "description": "A retail box, cut out on a transparent background.",
+      "category": "packaging",
+      "width": 643,
+      "height": 1024,
+      "transparent": true,
+      "scene": "/templates/product-box-cutout/scene.webp",
+      "matte": {
+        "src": "/templates/product-box-cutout/matte.png",
+        "x": 100,
+        "y": 53,
+        "width": 523,
+        "height": 954
+      },
+      "quad": [
+        [
+          104,
+          85.34
+        ],
+        [
+          621.99,
+          56.15
+        ],
+        [
+          623.36,
+          945.54
+        ],
+        [
+          104,
+          1008.04
+        ]
+      ],
+      "aspect": 0.5787,
+      "surface": {
+        "width": 523,
+        "height": 923
+      },
+      "placeholder": "/templates/product-box-cutout/placeholder.webp",
+      "thumb": {
+        "src": "/templates/product-box-cutout/thumb.webp",
+        "width": 452,
+        "height": 720
+      }
+    },
+    {
+      "slug": "shopping-bag-cutout",
+      "title": "Paper shopping bag, cutout",
+      "description": "A paper shopping bag, cut out on a transparent background.",
+      "category": "packaging",
+      "width": 987,
+      "height": 1490,
+      "transparent": true,
+      "scene": "/templates/shopping-bag-cutout/scene.webp",
+      "matte": {
+        "src": "/templates/shopping-bag-cutout/matte.png",
+        "x": 126,
+        "y": 396,
+        "width": 830,
+        "height": 1062
+      },
+      "quad": [
+        [
+          131.59,
+          434.28
+        ],
+        [
+          950.99,
+          400.84
+        ],
+        [
+          956.56,
+          1395.59
+        ],
+        [
+          137.03,
+          1459.5
+        ]
+      ],
+      "aspect": 0.8161,
+      "surface": {
+        "width": 822,
+        "height": 1025
+      },
+      "placeholder": "/templates/shopping-bag-cutout/placeholder.webp",
+      "thumb": {
+        "src": "/templates/shopping-bag-cutout/thumb.webp",
+        "width": 477,
+        "height": 720
+      }
+    },
+    {
+      "slug": "t-shirt-cutout",
+      "title": "T-shirt, cutout",
+      "description": "A white T-shirt with a chest print area, cut out on a transparent background.",
+      "category": "apparel",
+      "width": 1024,
+      "height": 1228,
+      "transparent": true,
+      "scene": "/templates/t-shirt-cutout/scene.webp",
+      "matte": {
+        "src": "/templates/t-shirt-cutout/matte.png",
+        "x": 263,
+        "y": 277,
+        "width": 498,
+        "height": 675
+      },
+      "quad": [
+        [
+          267,
+          282
+        ],
+        [
+          757,
+          282
+        ],
+        [
+          757,
+          946
+        ],
+        [
+          267,
+          946
+        ]
+      ],
+      "aspect": 0.738,
+      "surface": {
+        "width": 490,
+        "height": 664
+      },
+      "placeholder": "/templates/t-shirt-cutout/placeholder.webp",
+      "thumb": {
+        "src": "/templates/t-shirt-cutout/thumb.webp",
+        "width": 600,
+        "height": 720
+      }
+    },
+    {
+      "slug": "tote-bag-cutout",
+      "title": "Tote bag, cutout",
+      "description": "A canvas tote bag, cut out on a transparent background.",
+      "category": "apparel",
+      "width": 970,
+      "height": 1536,
+      "transparent": true,
+      "scene": "/templates/tote-bag-cutout/scene.webp",
+      "matte": {
+        "src": "/templates/tote-bag-cutout/matte.png",
+        "x": 101,
+        "y": 758,
+        "width": 770,
+        "height": 634
+      },
+      "quad": [
+        [
+          102,
+          759
+        ],
+        [
+          870,
+          759
+        ],
+        [
+          870,
+          1391
+        ],
+        [
+          102,
+          1391
+        ]
+      ],
+      "aspect": 1.2152,
+      "surface": {
+        "width": 768,
+        "height": 632
+      },
+      "placeholder": "/templates/tote-bag-cutout/placeholder.webp",
+      "thumb": {
+        "src": "/templates/tote-bag-cutout/thumb.webp",
+        "width": 455,
+        "height": 720
+      }
+    },
+    {
+      "slug": "roll-up-banner-cutout",
+      "title": "Roll-up banner, cutout",
+      "description": "A roll-up banner stand, cut out on a transparent background.",
+      "category": "signage",
+      "width": 722,
+      "height": 1530,
+      "transparent": true,
+      "scene": "/templates/roll-up-banner-cutout/scene.webp",
+      "matte": {
+        "src": "/templates/roll-up-banner-cutout/matte.png",
+        "x": 49,
+        "y": 47,
+        "width": 625,
+        "height": 1348
+      },
+      "quad": [
+        [
+          56,
+          52.82
+        ],
+        [
+          664.99,
+          54.75
+        ],
+        [
+          668.08,
+          1387.99
+        ],
+        [
+          54.69999999999999,
+          1389.43
+        ]
+      ],
+      "aspect": 0.4577,
+      "surface": {
+        "width": 613,
+        "height": 1337
+      },
+      "placeholder": "/templates/roll-up-banner-cutout/placeholder.webp",
+      "thumb": {
+        "src": "/templates/roll-up-banner-cutout/thumb.webp",
+        "width": 340,
+        "height": 720
+      }
     }
   ]
 }

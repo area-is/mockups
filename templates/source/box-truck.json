@@ -1,0 +1,23 @@
+{
+  "slug": "box-truck",
+  "model": "gpt-image-2.6-sunburst",
+  "quality": "low",
+  "size": "1536x1024",
+  "key": "green",
+  "background": "opaque",
+  "generatedAt": "2026-12-04T14:59:30.894Z",
+  "usage": {
+    "input_tokens": 228,
+    "input_tokens_details": {
+      "image_tokens": 0,
+      "text_tokens": 228
+    },
+    "output_tokens": 664,
+    "output_tokens_details": {
+      "image_tokens": 664,
+      "text_tokens": 0
+    },
+    "total_tokens": 892
+  },
+  "prompt": "A white box truck parked on a clean, empty street in front of a plain, light grey building wall, seen from the side at a slight angle so the large flat side of its cargo box faces the camera. There are no people, plants or other vehicles. Nothing else is in the frame. The large flat side panel of the truck's cargo box shows ONLY a perfectly flat, uniform, solid, fully opaque chroma-key green (#00FF00) fill covering its entire area edge to edge, like a green screen prepared for compositing. There is no content, interface, text, icon, pattern, gradient, reflection, glare or shadow on the large flat side panel of the truck's cargo box. The whole large flat side panel of the truck's cargo box is unobstructed and entirely inside the frame, with all four of its corners visible. Nothing else in the image is green. A clean, minimal, uncluttered composition with plenty of empty space. Photorealistic product photography with soft, even light. No logos, no brand names and no text anywhere in the image."
+}

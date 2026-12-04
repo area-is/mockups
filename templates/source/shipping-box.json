@@ -1,0 +1,23 @@
+{
+  "slug": "shipping-box",
+  "model": "gpt-image-2.6-sunburst",
+  "quality": "low",
+  "size": "1536x1024",
+  "key": "green",
+  "background": "opaque",
+  "generatedAt": "2026-12-04T14:58:31.365Z",
+  "usage": {
+    "input_tokens": 211,
+    "input_tokens_details": {
+      "image_tokens": 0,
+      "text_tokens": 211
+    },
+    "output_tokens": 664,
+    "output_tokens_details": {
+      "image_tokens": 664,
+      "text_tokens": 0
+    },
+    "total_tokens": 875
+  },
+  "prompt": "A single closed brown corrugated cardboard shipping box standing on a plain, pale concrete floor against a plain, empty, white wall, seen at a three-quarter angle from slightly above. There is no tape, label or printing on the box. Nothing else is in the frame. The large front side of the box shows ONLY a perfectly flat, uniform, solid, fully opaque chroma-key green (#00FF00) fill covering its entire area edge to edge, like a green screen prepared for compositing. There is no content, interface, text, icon, pattern, gradient, reflection, glare or shadow on the large front side of the box. The whole large front side of the box is unobstructed and entirely inside the frame, with all four of its corners visible. Nothing else in the image is green. A clean, minimal, uncluttered composition with plenty of empty space. Photorealistic product photography with soft, even light. No logos, no brand names and no text anywhere in the image."
+}

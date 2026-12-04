@@ -1,0 +1,23 @@
+{
+  "slug": "framed-print-landscape",
+  "model": "gpt-image-2.6-sunburst",
+  "quality": "low",
+  "size": "1536x1024",
+  "key": "green",
+  "background": "opaque",
+  "generatedAt": "2026-12-04T14:58:58.153Z",
+  "usage": {
+    "input_tokens": 200,
+    "input_tokens_details": {
+      "image_tokens": 0,
+      "text_tokens": 200
+    },
+    "output_tokens": 664,
+    "output_tokens_details": {
+      "image_tokens": 664,
+      "text_tokens": 0
+    },
+    "total_tokens": 864
+  },
+  "prompt": "A single landscape framed print with a wide white mat in a thin light oak frame hanging on a plain, empty, warm white wall, seen straight on in soft daylight. The frame has no glass. Nothing else is in the frame. The artwork inside the white mat shows ONLY a perfectly flat, uniform, solid, fully opaque chroma-key green (#00FF00) fill covering its entire area edge to edge, like a green screen prepared for compositing. There is no content, interface, text, icon, pattern, gradient, reflection, glare or shadow on the artwork inside the white mat. The whole artwork inside the white mat is unobstructed and entirely inside the frame, with all four of its corners visible. Nothing else in the image is green. A clean, minimal, uncluttered composition with plenty of empty space. Photorealistic product photography with soft, even light. No logos, no brand names and no text anywhere in the image."
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "greeting-card-cutout",
+  "model": "gpt-image-2.6-sunburst",
+  "quality": "low",
+  "size": "1024x1024",
+  "key": "green",
+  "background": "transparent",
+  "generatedAt": "2026-12-04T14:59:56.873Z",
+  "usage": {
+    "input_tokens": 202,
+    "input_tokens_details": {
+      "image_tokens": 0,
+      "text_tokens": 202
+    },
+    "output_tokens": 824,
+    "output_tokens_details": {
+      "image_tokens": 824,
+      "text_tokens": 0
+    },
+    "total_tokens": 1026
+  },
+  "prompt": "A single folded portrait greeting card standing upright and slightly open, turned so its front panel faces the camera at a gentle angle, centred with a margin around it. The inside edge of the card is white. The front panel of the card shows ONLY a perfectly flat, uniform, solid, fully opaque chroma-key green (#00FF00) fill covering its entire area edge to edge, like a green screen prepared for compositing. There is no content, interface, text, icon, pattern, gradient, reflection, glare or shadow on the front panel of the card. The whole front panel of the card is unobstructed and entirely inside the frame, with all four of its corners visible. Nothing else in the image is green. An isolated product cutout on a fully transparent background: no backdrop, no surface, no floor and no cast shadow. Photorealistic, with soft even studio light. No logos, no brand names and no text anywhere in the image."
+}

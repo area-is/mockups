@@ -1,6 +1,6 @@
 # mockups
 
-A free product mockup service. Pick a template (a phone, a laptop, a poster…), drop in your own image, and download the finished mockup as a PNG. Everything is rendered in the browser, so user images are never uploaded.
+A free product mockup service. Pick a template (a phone, a book cover, a T-shirt, a shop sign…), drop in your own image, and download the finished mockup as a PNG. Everything is rendered in the browser, so user images are never uploaded.
 
 There are two kinds of template: **scenes**, which are photos with plain backgrounds, and **cutouts**, which are devices on a transparent background that stays transparent in the download.
 

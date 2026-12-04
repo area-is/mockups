@@ -1,0 +1,23 @@
+{
+  "slug": "poster-on-wall",
+  "model": "gpt-image-2.6-sunburst",
+  "quality": "low",
+  "size": "1024x1536",
+  "key": "green",
+  "background": "opaque",
+  "generatedAt": "2026-12-04T14:57:43.170Z",
+  "usage": {
+    "input_tokens": 179,
+    "input_tokens_details": {
+      "image_tokens": 0,
+      "text_tokens": 179
+    },
+    "output_tokens": 664,
+    "output_tokens_details": {
+      "image_tokens": 664,
+      "text_tokens": 0
+    },
+    "total_tokens": 843
+  },
+  "prompt": "A single large portrait paper poster pasted perfectly flat onto a plain, smooth, light grey concrete wall, seen straight on in soft daylight. Nothing else is on the wall or in the frame. The poster shows ONLY a perfectly flat, uniform, solid, fully opaque chroma-key green (#00FF00) fill covering its entire area edge to edge, like a green screen prepared for compositing. There is no content, interface, text, icon, pattern, gradient, reflection, glare or shadow on the poster. The whole poster is unobstructed and entirely inside the frame, with all four of its corners visible. Nothing else in the image is green. A clean, minimal, uncluttered composition with plenty of empty space. Photorealistic product photography with soft, even light. No logos, no brand names and no text anywhere in the image."
+}
