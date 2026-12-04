@@ -38,6 +38,8 @@ interface TemplateGridProps {
  * three columns, the templates fill the other nine, three columns each.
  * Every image sits in a square, flush with its bottom-left corner, so images
  * of different shapes share a baseline and a left edge with their captions.
+ * Cutouts sit on a checkerboard that covers exactly the image's bounds, so
+ * the transparent area reads as part of the template.
  */
 export function TemplateGrid({ heading, headingId, note, templates, eager = 0 }: TemplateGridProps) {
   return (
@@ -59,15 +61,19 @@ export function TemplateGrid({ heading, headingId, note, templates, eager = 0 }:
               prefetch="intent"
               className="group block focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ink"
             >
-              <img
-                src={template.thumb.src}
-                width={template.thumb.width}
-                height={template.thumb.height}
-                alt={`${template.title} mockup`}
-                loading={index < eager ? "eager" : "lazy"}
-                decoding="async"
-                className="aspect-square w-full object-contain object-left-bottom"
-              />
+              <div className="flex aspect-square items-end">
+                <img
+                  src={template.thumb.src}
+                  width={template.thumb.width}
+                  height={template.thumb.height}
+                  alt={`${template.title} mockup`}
+                  loading={index < eager ? "eager" : "lazy"}
+                  decoding="async"
+                  // A portrait image is as tall as the square, a landscape one as wide.
+                  style={{ width: `${Math.min(1, template.thumb.width / template.thumb.height) * 100}%` }}
+                  className={`h-auto ${template.transparent ? "checkerboard" : ""}`}
+                />
+              </div>
               <h3 className="mt-3 font-medium underline-offset-4 group-hover:underline">{template.title}</h3>
               {/* Label beside value where the tile is wide enough, above it where not. */}
               <dl className="grid gap-x-3 whitespace-nowrap text-muted tabular-nums @[13.5rem]:grid-cols-[auto_1fr]">

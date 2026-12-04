@@ -31,7 +31,7 @@ Node 22.22 or later is required (React Router 8 needs it, and the scripts and te
    - finds the key-coloured surface and its four corners,
    - estimates the surface's true aspect ratio from its perspective,
    - for a cutout, cleans up the alpha channel and crops the image to its subject,
-   - writes `scene.webp` (the photo with the key colour removed), `matte.png` (how strongly the design shows at each pixel, which carries both soft edges and shading), a placeholder design and a gallery thumbnail to `public/templates/<slug>/`,
+   - writes `scene.webp` (the photo with the key colour removed), `matte.png` (how strongly the design shows at each pixel, which carries both soft edges and shading), a placeholder design and a gallery thumbnail to `public/templates/<slug>/`. The placeholder is a gradient in the greens of the [3D Mockups](https://3d-mockups.area.is) logo with the mockup area's size written on it in JetBrains Mono, drawn as outlines so the result does not depend on the fonts installed,
    - writes the manifest the app reads, `app/data/templates.json`, including the template's size and the size of its mockup area in pixels.
 
 The scene prompts ask for plain backgrounds with nothing else in the frame; keep new ones that way.
@@ -58,7 +58,7 @@ Use the `magenta` key colour for scenes that naturally contain green, such as pl
 
 - All text is Inter (self-hosted through `@fontsource-variable/inter`) at one size, 16px, with tightened letter spacing. Hierarchy comes from weight, colour and position, so avoid adding font-size utilities.
 - Every block sits on the 12-column `page-grid` utility defined in [`app/app.css`](app/app.css) (4 columns below 1024px). Labels take columns 1–3 and content takes 4–12.
-- No cards, borders or tinted panels. The one exception is the checkerboard behind a cutout's preview, which shows where it is transparent.
+- No cards, borders or tinted panels. The one exception is the checkerboard behind cutouts, in the gallery and the editor, which shows where they are transparent.
 
 ## Project layout
 
