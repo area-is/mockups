@@ -175,7 +175,11 @@ export function keyOut(source: Pixels, key: KeyColor, rotate = 0): KeyResult {
   const keynessOf = KEYNESS[key];
 
   const keyness = new Float32Array(count);
-  for (let i = 0; i < count; i++) keyness[i] = keynessOf(data[i * 4], data[i * 4 + 1], data[i * 4 + 2]);
+  for (let i = 0; i < count; i++) {
+    // Transparent pixels have no meaningful colour.
+    if (data[i * 4 + 3] < 16) continue;
+    keyness[i] = keynessOf(data[i * 4], data[i * 4 + 1], data[i * 4 + 2]);
+  }
 
   // 1. Find the surface: the largest connected patch of strongly keyed pixels.
   const strong = keyness.filter((k) => k > 60).sort();

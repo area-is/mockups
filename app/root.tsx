@@ -1,8 +1,16 @@
+import interLatin from "@fontsource-variable/inter/files/inter-latin-wght-normal.woff2?url";
 import { isRouteErrorResponse, Link, Links, Meta, Outlet, Scripts, ScrollRestoration } from "react-router";
 
 import type { Route } from "./+types/root";
 import "./app.css";
 import { SITE_NAME } from "./lib/site";
+
+export const links: Route.LinksFunction = () => [
+  // The font every page needs, fetched before the stylesheet asks for it.
+  { rel: "preload", href: interLatin, as: "font", type: "font/woff2", crossOrigin: "anonymous" },
+];
+
+const linkStyle = "underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink";
 
 export function Layout({ children }: { children: React.ReactNode }) {
   return (
@@ -13,23 +21,23 @@ export function Layout({ children }: { children: React.ReactNode }) {
         <Meta />
         <Links />
       </head>
-      <body className="flex min-h-dvh flex-col bg-zinc-50 font-sans text-zinc-700 antialiased dark:bg-zinc-950 dark:text-zinc-300">
-        <header className="border-b border-zinc-950/10 dark:border-white/10">
-          <div className="mx-auto flex max-w-6xl items-center justify-between px-5 py-4">
-            <Link to="/" className="text-lg font-semibold tracking-tight text-zinc-950 dark:text-white">
-              {SITE_NAME}
+      <body className="flex min-h-dvh flex-col bg-paper font-sans text-ink antialiased">
+        <header className="page-grid py-6">
+          <Link to="/" className={`col-span-2 justify-self-start font-medium lg:col-span-3 ${linkStyle}`}>
+            {SITE_NAME}
+          </Link>
+          <nav aria-label="Main" className="col-span-2 lg:col-span-6">
+            <Link to="/" className={linkStyle}>
+              Templates
             </Link>
-            <nav aria-label="Main">
-              <Link to="/" className="text-sm font-medium text-zinc-600 hover:text-zinc-950 dark:text-zinc-300 dark:hover:text-white">
-                Templates
-              </Link>
-            </nav>
-          </div>
+          </nav>
+          <p className="col-span-3 hidden text-muted lg:block">Free. No sign-up.</p>
         </header>
         <div className="flex-1">{children}</div>
-        <footer className="border-t border-zinc-950/10 dark:border-white/10">
-          <p className="mx-auto max-w-6xl px-5 py-6 text-sm text-zinc-500 dark:text-zinc-400">
-            Free to use. Mockups are rendered in your browser, so your images are never uploaded.
+        <footer className="page-grid py-10 text-muted">
+          <p className="col-span-4 lg:col-span-3">{SITE_NAME}</p>
+          <p className="col-span-4 lg:col-span-6">
+            Mockups are rendered in your browser. Your images are never uploaded.
           </p>
         </footer>
         <ScrollRestoration />
@@ -61,19 +69,21 @@ export function ErrorBoundary({ error }: Route.ErrorBoundaryProps) {
   }
 
   return (
-    <main className="mx-auto max-w-6xl px-5 py-16">
-      <h1 className="text-3xl font-semibold tracking-tight text-zinc-950 dark:text-white">{heading}</h1>
-      <p className="mt-3">{details}</p>
-      <p className="mt-6">
-        <Link to="/" className="font-medium text-indigo-600 hover:underline dark:text-indigo-400">
-          Browse templates
-        </Link>
-      </p>
-      {stack && (
-        <pre className="mt-8 w-full overflow-x-auto rounded-lg bg-zinc-950/5 p-4 text-sm dark:bg-white/5">
-          <code>{stack}</code>
-        </pre>
-      )}
+    <main className="page-grid py-16">
+      <div className="col-span-4 lg:col-span-6 lg:col-start-4">
+        <h1 className="font-medium">{heading}</h1>
+        <p>{details}</p>
+        <p className="mt-6">
+          <Link to="/" className="underline underline-offset-4">
+            Browse templates
+          </Link>
+        </p>
+        {stack && (
+          <pre className="mt-8 w-full overflow-x-auto text-muted">
+            <code>{stack}</code>
+          </pre>
+        )}
+      </div>
     </main>
   );
 }

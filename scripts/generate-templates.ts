@@ -52,6 +52,7 @@ async function generate(def: TemplateDefinition): Promise<number> {
       quality: args.quality,
       // Lossless output: lossy compression smears the key colour at edges.
       output_format: "png",
+      background: def.transparent ? "transparent" : "opaque",
       n: 1,
     }),
   });
@@ -74,6 +75,7 @@ async function generate(def: TemplateDefinition): Promise<number> {
         quality: args.quality,
         size: `${width}x${height}`,
         key: def.key,
+        background: def.transparent ? "transparent" : "opaque",
         generatedAt: new Date().toISOString(),
         usage: body.usage ?? null,
         prompt,

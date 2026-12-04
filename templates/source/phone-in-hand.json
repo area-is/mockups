@@ -4,19 +4,20 @@
   "quality": "low",
   "size": "1024x1536",
   "key": "green",
-  "generatedAt": "2026-12-04T04:10:29.252Z",
+  "background": "opaque",
+  "generatedAt": "2026-12-04T07:04:08.630Z",
   "usage": {
-    "input_tokens": 183,
+    "input_tokens": 211,
     "input_tokens_details": {
       "image_tokens": 0,
-      "text_tokens": 183
+      "text_tokens": 211
     },
     "output_tokens": 664,
     "output_tokens_details": {
       "image_tokens": 664,
       "text_tokens": 0
     },
-    "total_tokens": 847
+    "total_tokens": 875
   },
-  "prompt": "A hand holding a modern generic smartphone upright, facing the camera almost straight on, in front of a softly blurred bright café interior. The phone has thin black bezels and rounded screen corners. The fingers grip the sides and back of the phone and do not cover any part of the screen. The phone screen shows ONLY a perfectly flat, uniform, solid chroma-key green (#00FF00) fill covering its entire area edge to edge, like a green screen prepared for compositing. There is no content, interface, text, icon, pattern, gradient, reflection, glare or shadow on the phone screen. The whole phone screen is unobstructed and entirely inside the frame, with all four of its corners visible. Nothing else in the image is green. Photorealistic product photography, soft natural light. No logos, no brand names and no text anywhere in the image."
+  "prompt": "A hand holding a modern generic smartphone upright, facing the camera almost straight on, against a plain, seamless, light warm-grey studio backdrop. Nothing else is in the frame. The phone has thin black bezels and rounded screen corners. The fingers grip the sides and back of the phone and do not cover any part of the screen. The phone screen shows ONLY a perfectly flat, uniform, solid, fully opaque chroma-key green (#00FF00) fill covering its entire area edge to edge, like a green screen prepared for compositing. There is no content, interface, text, icon, pattern, gradient, reflection, glare or shadow on the phone screen. The whole phone screen is unobstructed and entirely inside the frame, with all four of its corners visible. Nothing else in the image is green. A clean, minimal, uncluttered composition with plenty of empty space. Photorealistic product photography with soft, even light. No logos, no brand names and no text anywhere in the image."
 }

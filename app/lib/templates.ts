@@ -18,6 +18,8 @@ export interface TemplateRecord {
   /** Size of the scene, and of exported images, in pixels. */
   width: number;
   height: number;
+  /** Whether the scene is a cutout on a transparent background. */
+  transparent: boolean;
   /** The photo, with the key colour removed from the mockup surface. */
   scene: string;
   /** Per-pixel content strength for the region of the scene it covers. */
@@ -26,6 +28,8 @@ export interface TemplateRecord {
   quad: [[number, number], [number, number], [number, number], [number, number]];
   /** True aspect ratio (width / height) of the surface. */
   aspect: number;
+  /** Size of the surface as it appears in the scene, in pixels: its longest edges. */
+  surface: { width: number; height: number };
   /** Default design, already at the surface's aspect ratio. */
   placeholder: string;
   thumb: { src: string; width: number; height: number };
