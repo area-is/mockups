@@ -1,0 +1,22 @@
+{
+  "slug": "tablet-on-table",
+  "model": "gpt-image-2.6-sunburst",
+  "quality": "low",
+  "size": "1536x1024",
+  "key": "green",
+  "generatedAt": "2026-12-04T04:10:44.218Z",
+  "usage": {
+    "input_tokens": 174,
+    "input_tokens_details": {
+      "image_tokens": 0,
+      "text_tokens": 174
+    },
+    "output_tokens": 664,
+    "output_tokens_details": {
+      "image_tokens": 664,
+      "text_tokens": 0
+    },
+    "total_tokens": 838
+  },
+  "prompt": "A generic tablet lying flat in landscape orientation on a grey stone table, photographed from directly above and rotated a few degrees, with a white stylus and a small cup of espresso nearby. The tablet has even black bezels and rounded screen corners. The tablet screen shows ONLY a perfectly flat, uniform, solid chroma-key green (#00FF00) fill covering its entire area edge to edge, like a green screen prepared for compositing. There is no content, interface, text, icon, pattern, gradient, reflection, glare or shadow on the tablet screen. The whole tablet screen is unobstructed and entirely inside the frame, with all four of its corners visible. Nothing else in the image is green. Photorealistic product photography, soft natural light. No logos, no brand names and no text anywhere in the image."
+}

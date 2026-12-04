@@ -1,0 +1,22 @@
+{
+  "slug": "street-billboard",
+  "model": "gpt-image-2.6-sunburst",
+  "quality": "low",
+  "size": "1536x1024",
+  "key": "magenta",
+  "generatedAt": "2026-12-04T04:10:47.286Z",
+  "usage": {
+    "input_tokens": 176,
+    "input_tokens_details": {
+      "image_tokens": 0,
+      "text_tokens": 176
+    },
+    "output_tokens": 664,
+    "output_tokens_details": {
+      "image_tokens": 664,
+      "text_tokens": 0
+    },
+    "total_tokens": 840
+  },
+  "prompt": "A large landscape billboard on a steel pole beside a city street at golden hour, seen from the pavement at a slight low angle, with office buildings, trees and a clear sky behind it. The billboard has a thin dark metal frame. The billboard face shows ONLY a perfectly flat, uniform, solid chroma-key magenta (#FF00FF) fill covering its entire area edge to edge, like a green screen prepared for compositing. There is no content, interface, text, icon, pattern, gradient, reflection, glare or shadow on the billboard face. The whole billboard face is unobstructed and entirely inside the frame, with all four of its corners visible. Nothing else in the image is magenta or pink. Photorealistic product photography, soft natural light. No logos, no brand names and no text anywhere in the image."
+}
