@@ -19,7 +19,7 @@ npm run typecheck    # generate types and run TypeScript
 npm test             # compositor unit tests
 ```
 
-Node 22.18 or later is required: the scripts and tests are TypeScript run directly by Node.
+Node 22.22 or later is required (React Router 8 needs it, and the scripts and tests are TypeScript run directly by Node).
 
 ## How a template is made
 
