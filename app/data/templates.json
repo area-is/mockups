@@ -43,7 +43,7 @@
       "placeholder": "/templates/phone-front/placeholder.webp",
       "thumb": {
         "src": "/templates/phone-front/thumb.webp",
-        "width": 368,
+        "width": 385,
         "height": 720
       }
     },
@@ -135,7 +135,7 @@
       "placeholder": "/templates/phone-in-hand-cutout/placeholder.webp",
       "thumb": {
         "src": "/templates/phone-in-hand-cutout/thumb.webp",
-        "width": 410,
+        "width": 430,
         "height": 720
       }
     },
@@ -182,7 +182,7 @@
       "thumb": {
         "src": "/templates/laptop-front/thumb.webp",
         "width": 720,
-        "height": 492
+        "height": 491
       }
     },
     {
@@ -319,7 +319,7 @@
       "placeholder": "/templates/phone-tilted/placeholder.webp",
       "thumb": {
         "src": "/templates/phone-tilted/thumb.webp",
-        "width": 285,
+        "width": 310,
         "height": 720
       }
     },

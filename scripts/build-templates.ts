@@ -6,11 +6,13 @@
  *   npm run templates:build
  *   npm run templates:build -- --debug out/   # also write corner overlays for review
  */
-import { existsSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { mkdir, rm, writeFile } from "node:fs/promises";
+import { createRequire } from "node:module";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { parseArgs } from "node:util";
+import opentype from "opentype.js";
 import sharp, { type Sharp } from "sharp";
 
 import { composite, estimateAspect, quadSize, type Pixels } from "../app/lib/compositor/index.ts";
@@ -26,6 +28,24 @@ const THUMB_SIZE = 720;
 const PLACEHOLDER_SIZE = 1200;
 
 const { values: args } = parseArgs({ options: { debug: { type: "string" } } });
+
+/**
+ * The colours of the 3D Mockups logo (https://3d-mockups.area.is), darkest
+ * first. The placeholder design is drawn in these.
+ */
+const BRAND_GREENS = ["#1E5A32", "#276D3E", "#2D9F4F", "#31D322"] as const;
+
+/**
+ * JetBrains Mono, for the size label on the placeholder. The text is drawn as
+ * outlines from this file, so the build looks the same whatever fonts the
+ * machine has installed.
+ */
+const labelFont = (() => {
+  const file = readFileSync(
+    createRequire(import.meta.url).resolve("@fontsource/jetbrains-mono/files/jetbrains-mono-latin-500-normal.woff"),
+  );
+  return opentype.parse(file.buffer.slice(file.byteOffset, file.byteOffset + file.byteLength));
+})();
 
 async function readPixels(input: string | Buffer): Promise<Pixels> {
   const { data, info } = await sharp(input).ensureAlpha().raw().toBuffer({ resolveWithObject: true });
@@ -95,26 +115,40 @@ function crop(image: Pixels, box: { left: number; top: number; width: number; he
   return { width: box.width, height: box.height, data };
 }
 
-/** A wallpaper-style gradient, so templates look finished before a design is added. */
-function placeholderSvg(width: number, height: number, seed: number): string {
-  const palettes = [
-    ["#4f46e5", "#db2777", "#f59e0b", "#0ea5e9"],
-    ["#0f766e", "#2563eb", "#a855f7", "#f97316"],
-    ["#be123c", "#7c3aed", "#0891b2", "#facc15"],
-  ];
-  const [a, b, c, d] = palettes[seed % palettes.length];
+/**
+ * The design a template shows before one is added: a gradient in the logo's
+ * greens with the mockup area's size written across the middle in white, so
+ * the size can be read off the preview.
+ */
+function placeholderSvg(width: number, height: number, label: string, seed: number): string {
+  const [darkest, dark, mid, bright] = BRAND_GREENS;
   const r = Math.max(width, height);
+  // Move the glows around from template to template so they do not all look alike.
+  const layouts = [
+    { glow: [0.85, 0.15], accent: [0.1, 0.9] },
+    { glow: [0.15, 0.2], accent: [0.9, 0.85] },
+    { glow: [0.8, 0.85], accent: [0.15, 0.1] },
+  ];
+  const { glow, accent } = layouts[seed % layouts.length];
+
+  // Size the label to the shorter side, but never wider than two thirds of the design.
+  const perEm = labelFont.getAdvanceWidth(label, 1);
+  const fontSize = Math.min(Math.min(width, height) * 0.09, (width * 0.66) / perEm);
+  const capHeight = ((labelFont.tables.os2?.sCapHeight ?? 730) / labelFont.unitsPerEm) * fontSize;
+  const x = (width - perEm * fontSize) / 2;
+  const baseline = (height + capHeight) / 2;
+  const text = labelFont.getPath(label, x, baseline, fontSize).toPathData(2);
+
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}">
   <defs>
-    <linearGradient id="base" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient>
-    <radialGradient id="g1"><stop offset="0" stop-color="${c}" stop-opacity="0.95"/><stop offset="1" stop-color="${c}" stop-opacity="0"/></radialGradient>
-    <radialGradient id="g2"><stop offset="0" stop-color="${d}" stop-opacity="0.9"/><stop offset="1" stop-color="${d}" stop-opacity="0"/></radialGradient>
-    <radialGradient id="g3"><stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${darkest}"/><stop offset="1" stop-color="${dark}"/></linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="${bright}" stop-opacity="0.75"/><stop offset="1" stop-color="${bright}" stop-opacity="0"/></radialGradient>
+    <radialGradient id="accent"><stop offset="0" stop-color="${mid}" stop-opacity="0.8"/><stop offset="1" stop-color="${mid}" stop-opacity="0"/></radialGradient>
   </defs>
   <rect width="100%" height="100%" fill="url(#base)"/>
-  <circle cx="${width * 0.82}" cy="${height * 0.2}" r="${r * 0.55}" fill="url(#g1)"/>
-  <circle cx="${width * 0.12}" cy="${height * 0.85}" r="${r * 0.6}" fill="url(#g2)"/>
-  <circle cx="${width * 0.3}" cy="${height * 0.12}" r="${r * 0.35}" fill="url(#g3)"/>
+  <circle cx="${width * accent[0]}" cy="${height * accent[1]}" r="${r * 0.65}" fill="url(#accent)"/>
+  <circle cx="${width * glow[0]}" cy="${height * glow[1]}" r="${r * 0.5}" fill="url(#glow)"/>
+  <path d="${text}" fill="#ffffff"/>
 </svg>`;
 }
 
@@ -156,16 +190,20 @@ async function build(def: (typeof templates)[number], index: number): Promise<Te
     .png({ compressionLevel: 9 })
     .toFile(join(outDir, "matte.png"));
 
+  const size = quadSize(keyed.quad);
+  const surface = { width: Math.round(size.width), height: Math.round(size.height) };
+
   const placeholderWidth = Math.round(aspect >= 1 ? PLACEHOLDER_SIZE : PLACEHOLDER_SIZE * aspect);
   const placeholderHeight = Math.round(aspect >= 1 ? PLACEHOLDER_SIZE / aspect : PLACEHOLDER_SIZE);
-  const placeholder = sharp(Buffer.from(placeholderSvg(placeholderWidth, placeholderHeight, index)));
+  const label = `${surface.width} × ${surface.height} px`;
+  const placeholder = sharp(Buffer.from(placeholderSvg(placeholderWidth, placeholderHeight, label, index)));
   await placeholder.clone().webp({ quality: 90 }).toFile(join(outDir, "placeholder.webp"));
 
   // The thumbnail is rendered by the same compositor the app uses.
   const finished = composite({ ...keyed, aspect, content: await readPixels(await placeholder.png().toBuffer()) });
-  // A cutout's thumbnail is trimmed tight, so its subject lines up with the gallery grid.
-  const thumbSource = transparent ? crop(finished, subjectBounds(finished, 0)) : finished;
-  const thumb = await finish(fromPixels(thumbSource))
+  // The thumbnail covers the whole image, so the checkerboard the gallery shows
+  // behind a cutout marks exactly what the download contains.
+  const thumb = await finish(fromPixels(finished))
     .resize({ width: THUMB_SIZE, height: THUMB_SIZE, fit: "inside" })
     .webp({ quality: 84, alphaQuality: 100 })
     .toFile(join(outDir, "thumb.webp"));
@@ -184,7 +222,6 @@ async function build(def: (typeof templates)[number], index: number): Promise<Te
     await fromPixels(scene).flatten(flat).jpeg({ quality: 92 }).toFile(join(args.debug, `${def.slug}-scene.jpg`));
   }
 
-  const size = quadSize(keyed.quad);
   console.log(
     `✓ ${def.slug}  surface ${Math.round(size.width)}×${Math.round(size.height)}px (${(keyed.coverage * 100).toFixed(0)}% of image)` +
       `  aspect ${aspect.toFixed(3)}${def.aspect ? " (set)" : ""}  key rgb(${keyed.keyColor.map(Math.round).join(",")})`,
@@ -203,7 +240,7 @@ async function build(def: (typeof templates)[number], index: number): Promise<Te
     matte: { src: url("matte.png"), x: keyed.matteX, y: keyed.matteY, width: keyed.matte.width, height: keyed.matte.height },
     quad: keyed.quad.map((p) => [p.x, p.y]) as TemplateRecord["quad"],
     aspect: Math.round(aspect * 10000) / 10000,
-    surface: { width: Math.round(size.width), height: Math.round(size.height) },
+    surface,
     placeholder: url("placeholder.webp"),
     thumb: { src: url("thumb.webp"), width: thumb.width, height: thumb.height },
   };
