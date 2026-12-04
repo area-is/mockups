@@ -19,6 +19,12 @@
 	},
 	"upload_source_maps": true,
 	/**
+	 * Serve previews on workers.dev URLs, so each branch's preview build has
+	 * a link. Takes effect on the next production deploy.
+	 * https://developers.cloudflare.com/workers/previews/custom-domains/
+	 */
+	"preview_urls": true,
+	/**
 	 * Branch previews (`wrangler preview`, which Workers Builds runs for
 	 * non-production branches) need this block to exist. It is empty because
 	 * previews use the same settings as production; put preview-only
