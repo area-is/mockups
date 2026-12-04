@@ -1,0 +1,251 @@
+{
+  "version": 1,
+  "templates": [
+    {
+      "slug": "phone-in-hand",
+      "title": "Phone in hand",
+      "description": "A hand holding a smartphone upright in a bright café.",
+      "category": "phone",
+      "width": 1024,
+      "height": 1536,
+      "scene": "/templates/phone-in-hand/scene.webp",
+      "matte": {
+        "src": "/templates/phone-in-hand/matte.png",
+        "x": 237,
+        "y": 131,
+        "width": 563,
+        "height": 1232
+      },
+      "quad": [
+        [
+          243,
+          136
+        ],
+        [
+          794,
+          136
+        ],
+        [
+          794,
+          1357
+        ],
+        [
+          243,
+          1357
+        ]
+      ],
+      "aspect": 0.4513,
+      "placeholder": "/templates/phone-in-hand/placeholder.webp",
+      "thumb": {
+        "src": "/templates/phone-in-hand/thumb.webp",
+        "width": 480,
+        "height": 720
+      }
+    },
+    {
+      "slug": "laptop-on-desk",
+      "title": "Laptop on a desk",
+      "description": "An open laptop in a bright, minimal home office.",
+      "category": "laptop",
+      "width": 1536,
+      "height": 1024,
+      "scene": "/templates/laptop-on-desk/scene.webp",
+      "matte": {
+        "src": "/templates/laptop-on-desk/matte.png",
+        "x": 221,
+        "y": 91,
+        "width": 859,
+        "height": 602
+      },
+      "quad": [
+        [
+          225.66,
+          107.38
+        ],
+        [
+          1051.5,
+          95.87
+        ],
+        [
+          1074.43,
+          627.57
+        ],
+        [
+          251.18,
+          688.89
+        ]
+      ],
+      "aspect": 1.4965,
+      "placeholder": "/templates/laptop-on-desk/placeholder.webp",
+      "thumb": {
+        "src": "/templates/laptop-on-desk/thumb.webp",
+        "width": 720,
+        "height": 480
+      }
+    },
+    {
+      "slug": "phone-on-desk",
+      "title": "Phone on a desk",
+      "description": "A smartphone lying on a light oak desk beside a coffee cup.",
+      "category": "phone",
+      "width": 1024,
+      "height": 1536,
+      "scene": "/templates/phone-on-desk/scene.webp",
+      "matte": {
+        "src": "/templates/phone-on-desk/matte.png",
+        "x": 43,
+        "y": 176,
+        "width": 703,
+        "height": 1192
+      },
+      "quad": [
+        [
+          40.28,
+          256.71
+        ],
+        [
+          532.35,
+          171.96
+        ],
+        [
+          750.64,
+          1277.16
+        ],
+        [
+          230.44,
+          1373.86
+        ]
+      ],
+      "aspect": 0.4517,
+      "placeholder": "/templates/phone-on-desk/placeholder.webp",
+      "thumb": {
+        "src": "/templates/phone-on-desk/thumb.webp",
+        "width": 480,
+        "height": 720
+      }
+    },
+    {
+      "slug": "tablet-on-table",
+      "title": "Tablet on a table",
+      "description": "A tablet lying on a stone table with a stylus and an espresso.",
+      "category": "tablet",
+      "width": 1536,
+      "height": 1024,
+      "scene": "/templates/tablet-on-table/scene.webp",
+      "matte": {
+        "src": "/templates/tablet-on-table/matte.png",
+        "x": 318,
+        "y": 72,
+        "width": 1130,
+        "height": 856
+      },
+      "quad": [
+        [
+          320.12,
+          148.52
+        ],
+        [
+          1386.2,
+          72.76
+        ],
+        [
+          1445.1,
+          850.52
+        ],
+        [
+          371.41,
+          923.98
+        ]
+      ],
+      "aspect": 1.3768,
+      "placeholder": "/templates/tablet-on-table/placeholder.webp",
+      "thumb": {
+        "src": "/templates/tablet-on-table/thumb.webp",
+        "width": 720,
+        "height": 480
+      }
+    },
+    {
+      "slug": "framed-poster",
+      "title": "Framed poster",
+      "description": "A framed poster on a white wall above a wooden sideboard.",
+      "category": "print",
+      "width": 1024,
+      "height": 1536,
+      "scene": "/templates/framed-poster/scene.webp",
+      "matte": {
+        "src": "/templates/framed-poster/matte.png",
+        "x": 226,
+        "y": 100,
+        "width": 721,
+        "height": 1019
+      },
+      "quad": [
+        [
+          232,
+          106
+        ],
+        [
+          941,
+          106
+        ],
+        [
+          941,
+          1113
+        ],
+        [
+          232,
+          1113
+        ]
+      ],
+      "aspect": 0.7041,
+      "placeholder": "/templates/framed-poster/placeholder.webp",
+      "thumb": {
+        "src": "/templates/framed-poster/thumb.webp",
+        "width": 480,
+        "height": 720
+      }
+    },
+    {
+      "slug": "street-billboard",
+      "title": "Street billboard",
+      "description": "A large billboard beside a city street at golden hour.",
+      "category": "outdoor",
+      "width": 1536,
+      "height": 1024,
+      "scene": "/templates/street-billboard/scene.webp",
+      "matte": {
+        "src": "/templates/street-billboard/matte.png",
+        "x": 245,
+        "y": 46,
+        "width": 1131,
+        "height": 586
+      },
+      "quad": [
+        [
+          254.01,
+          47.86
+        ],
+        [
+          1363.06,
+          146.89
+        ],
+        [
+          1373.2,
+          628.67
+        ],
+        [
+          250.57,
+          594.89
+        ]
+      ],
+      "aspect": 2.2278,
+      "placeholder": "/templates/street-billboard/placeholder.webp",
+      "thumb": {
+        "src": "/templates/street-billboard/thumb.webp",
+        "width": 720,
+        "height": 480
+      }
+    }
+  ]
+}
