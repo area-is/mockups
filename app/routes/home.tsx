@@ -1,4 +1,4 @@
-import { TemplateCard } from "~/components/TemplateCard";
+import { summarize, TemplateGrid } from "~/components/TemplateGrid";
 import { listTemplates } from "~/data/templates.server";
 import { SITE_DESCRIPTION, SITE_NAME, SITE_TAGLINE } from "~/lib/site";
 
@@ -16,36 +16,39 @@ export function meta({}: Route.MetaArgs) {
 }
 
 export function loader() {
+  const templates = listTemplates();
   return {
-    templates: listTemplates().map(({ slug, title, category, thumb }) => ({ slug, title, category, thumb })),
+    scenes: templates.filter((template) => !template.transparent).map(summarize),
+    cutouts: templates.filter((template) => template.transparent).map(summarize),
   };
 }
 
 export default function Home({ loaderData }: Route.ComponentProps) {
   return (
-    <main className="mx-auto max-w-6xl px-5 pb-20">
-      <section className="max-w-2xl py-14 sm:py-20">
-        <h1 className="text-4xl font-semibold tracking-tight text-balance text-zinc-950 sm:text-5xl dark:text-white">
-          Put your design in the picture
-        </h1>
-        <p className="mt-5 text-lg text-pretty">
-          Pick a template, drop in a screenshot or artwork, and download a finished mockup. It is free, there is
-          nothing to sign up for, and your images never leave your browser.
-        </p>
-      </section>
-
-      <section aria-labelledby="templates-heading">
-        <h2 id="templates-heading" className="sr-only">
-          Templates
-        </h2>
-        <div className="columns-1 gap-5 sm:columns-2 lg:columns-3">
-          {loaderData.templates.map((template, index) => (
-            <div key={template.slug} className="mb-5 break-inside-avoid">
-              <TemplateCard template={template} eager={index < 3} />
-            </div>
-          ))}
+    <main className="pb-16">
+      <section className="page-grid pt-16 pb-20">
+        <div className="col-span-4 lg:col-span-6 lg:col-start-4">
+          <h1 className="font-medium">Put your design in the picture.</h1>
+          <p className="max-w-[52ch]">
+            Pick a template, drop in a screenshot or artwork, and download a finished mockup. It is free, there is
+            nothing to sign up for, and your images never leave your browser.
+          </p>
         </div>
       </section>
+
+      <TemplateGrid
+        heading="Scenes"
+        headingId="scenes-heading"
+        note="Photographs with plain, quiet backgrounds."
+        templates={loaderData.scenes}
+        eager={3}
+      />
+      <TemplateGrid
+        heading="Cutouts"
+        headingId="cutouts-heading"
+        note="Transparent backgrounds, ready to place on anything."
+        templates={loaderData.cutouts}
+      />
     </main>
   );
 }

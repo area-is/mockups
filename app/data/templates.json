@@ -2,80 +2,90 @@
   "version": 1,
   "templates": [
     {
-      "slug": "phone-in-hand",
-      "title": "Phone in hand",
-      "description": "A hand holding a smartphone upright in a bright café.",
+      "slug": "phone-front",
+      "title": "Phone, front view",
+      "description": "A smartphone seen straight on, cut out on a transparent background.",
       "category": "phone",
-      "width": 1024,
+      "width": 822,
       "height": 1536,
-      "scene": "/templates/phone-in-hand/scene.webp",
+      "transparent": true,
+      "scene": "/templates/phone-front/scene.webp",
       "matte": {
-        "src": "/templates/phone-in-hand/matte.png",
-        "x": 237,
-        "y": 131,
-        "width": 563,
-        "height": 1232
+        "src": "/templates/phone-front/matte.png",
+        "x": 61,
+        "y": 49,
+        "width": 701,
+        "height": 1437
       },
       "quad": [
         [
-          243,
-          136
+          67,
+          55
         ],
         [
-          794,
-          136
+          756,
+          55
         ],
         [
-          794,
-          1357
+          756,
+          1480
         ],
         [
-          243,
-          1357
+          67,
+          1480
         ]
       ],
-      "aspect": 0.4513,
-      "placeholder": "/templates/phone-in-hand/placeholder.webp",
+      "aspect": 0.4835,
+      "surface": {
+        "width": 689,
+        "height": 1425
+      },
+      "placeholder": "/templates/phone-front/placeholder.webp",
       "thumb": {
-        "src": "/templates/phone-in-hand/thumb.webp",
-        "width": 480,
+        "src": "/templates/phone-front/thumb.webp",
+        "width": 368,
         "height": 720
       }
     },
     {
       "slug": "laptop-on-desk",
       "title": "Laptop on a desk",
-      "description": "An open laptop in a bright, minimal home office.",
+      "description": "An open laptop on a plain white desk against an empty wall.",
       "category": "laptop",
       "width": 1536,
       "height": 1024,
+      "transparent": false,
       "scene": "/templates/laptop-on-desk/scene.webp",
       "matte": {
         "src": "/templates/laptop-on-desk/matte.png",
-        "x": 221,
-        "y": 91,
-        "width": 859,
-        "height": 602
+        "x": 597,
+        "y": 266,
+        "width": 767,
+        "height": 506
       },
       "quad": [
         [
-          225.66,
-          107.38
+          629.71,
+          283.46
         ],
         [
-          1051.5,
-          95.87
+          1358.95,
+          271.02
         ],
         [
-          1074.43,
-          627.57
+          1341.14,
+          766.42
         ],
         [
-          251.18,
-          688.89
+          600.35,
+          736.96
         ]
       ],
-      "aspect": 1.4965,
+      "aspect": 1.5441,
+      "surface": {
+        "width": 741,
+        "height": 496
+      },
       "placeholder": "/templates/laptop-on-desk/placeholder.webp",
       "thumb": {
         "src": "/templates/laptop-on-desk/thumb.webp",
@@ -84,42 +94,139 @@
       }
     },
     {
-      "slug": "phone-on-desk",
-      "title": "Phone on a desk",
-      "description": "A smartphone lying on a light oak desk beside a coffee cup.",
+      "slug": "phone-in-hand-cutout",
+      "title": "Phone in hand, cutout",
+      "description": "A hand holding a smartphone, cut out on a transparent background.",
       "category": "phone",
-      "width": 1024,
+      "width": 918,
       "height": 1536,
-      "scene": "/templates/phone-on-desk/scene.webp",
+      "transparent": true,
+      "scene": "/templates/phone-in-hand-cutout/scene.webp",
       "matte": {
-        "src": "/templates/phone-on-desk/matte.png",
-        "x": 43,
-        "y": 176,
-        "width": 703,
-        "height": 1192
+        "src": "/templates/phone-in-hand-cutout/matte.png",
+        "x": 262,
+        "y": 27,
+        "width": 500,
+        "height": 1007
       },
       "quad": [
         [
-          40.28,
-          256.71
+          267.4,
+          33
         ],
         [
-          532.35,
-          171.96
+          757,
+          33
         ],
         [
-          750.64,
-          1277.16
+          757,
+          1028
         ],
         [
-          230.44,
-          1373.86
+          271.37,
+          1028
         ]
       ],
-      "aspect": 0.4517,
-      "placeholder": "/templates/phone-on-desk/placeholder.webp",
+      "aspect": 0.491,
+      "surface": {
+        "width": 490,
+        "height": 995
+      },
+      "placeholder": "/templates/phone-in-hand-cutout/placeholder.webp",
       "thumb": {
-        "src": "/templates/phone-on-desk/thumb.webp",
+        "src": "/templates/phone-in-hand-cutout/thumb.webp",
+        "width": 410,
+        "height": 720
+      }
+    },
+    {
+      "slug": "laptop-front",
+      "title": "Laptop, front view",
+      "description": "An open laptop seen from the front, cut out on a transparent background.",
+      "category": "laptop",
+      "width": 1502,
+      "height": 1024,
+      "transparent": true,
+      "scene": "/templates/laptop-front/scene.webp",
+      "matte": {
+        "src": "/templates/laptop-front/matte.png",
+        "x": 181,
+        "y": 49,
+        "width": 1138,
+        "height": 667
+      },
+      "quad": [
+        [
+          187,
+          56
+        ],
+        [
+          1313,
+          54.02
+        ],
+        [
+          1313,
+          710
+        ],
+        [
+          186,
+          710
+        ]
+      ],
+      "aspect": 1.7196,
+      "surface": {
+        "width": 1127,
+        "height": 656
+      },
+      "placeholder": "/templates/laptop-front/placeholder.webp",
+      "thumb": {
+        "src": "/templates/laptop-front/thumb.webp",
+        "width": 720,
+        "height": 492
+      }
+    },
+    {
+      "slug": "phone-in-hand",
+      "title": "Phone in hand",
+      "description": "A hand holding a smartphone against a plain studio backdrop.",
+      "category": "phone",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "scene": "/templates/phone-in-hand/scene.webp",
+      "matte": {
+        "src": "/templates/phone-in-hand/matte.png",
+        "x": 288,
+        "y": 291,
+        "width": 453,
+        "height": 947
+      },
+      "quad": [
+        [
+          294,
+          297
+        ],
+        [
+          735,
+          297
+        ],
+        [
+          735,
+          1232
+        ],
+        [
+          294,
+          1232
+        ]
+      ],
+      "aspect": 0.4717,
+      "surface": {
+        "width": 441,
+        "height": 935
+      },
+      "placeholder": "/templates/phone-in-hand/placeholder.webp",
+      "thumb": {
+        "src": "/templates/phone-in-hand/thumb.webp",
         "width": 480,
         "height": 720
       }
@@ -127,37 +234,42 @@
     {
       "slug": "tablet-on-table",
       "title": "Tablet on a table",
-      "description": "A tablet lying on a stone table with a stylus and an espresso.",
+      "description": "A tablet lying on a plain, pale concrete surface.",
       "category": "tablet",
       "width": 1536,
       "height": 1024,
+      "transparent": false,
       "scene": "/templates/tablet-on-table/scene.webp",
       "matte": {
         "src": "/templates/tablet-on-table/matte.png",
-        "x": 318,
-        "y": 72,
-        "width": 1130,
-        "height": 856
+        "x": 279,
+        "y": 169,
+        "width": 982,
+        "height": 678
       },
       "quad": [
         [
-          320.12,
-          148.52
+          283.47,
+          228.92
         ],
         [
-          1386.2,
-          72.76
+          1221.11,
+          172.91
         ],
         [
-          1445.1,
-          850.52
+          1255.98,
+          790.52
         ],
         [
-          371.41,
-          923.98
+          320.28,
+          842.81
         ]
       ],
-      "aspect": 1.3768,
+      "aspect": 1.5212,
+      "surface": {
+        "width": 939,
+        "height": 619
+      },
       "placeholder": "/templates/tablet-on-table/placeholder.webp",
       "thumb": {
         "src": "/templates/tablet-on-table/thumb.webp",
@@ -166,85 +278,187 @@
       }
     },
     {
-      "slug": "framed-poster",
-      "title": "Framed poster",
-      "description": "A framed poster on a white wall above a wooden sideboard.",
-      "category": "print",
-      "width": 1024,
+      "slug": "phone-tilted",
+      "title": "Phone, tilted",
+      "description": "A smartphone turned at an angle, cut out on a transparent background.",
+      "category": "phone",
+      "width": 661,
       "height": 1536,
-      "scene": "/templates/framed-poster/scene.webp",
+      "transparent": true,
+      "scene": "/templates/phone-tilted/scene.webp",
       "matte": {
-        "src": "/templates/framed-poster/matte.png",
-        "x": 226,
-        "y": 100,
-        "width": 721,
-        "height": 1019
+        "src": "/templates/phone-tilted/matte.png",
+        "x": 40,
+        "y": 38,
+        "width": 524,
+        "height": 1461
       },
       "quad": [
         [
-          232,
-          106
+          45,
+          161.86
         ],
         [
-          941,
-          106
+          558,
+          25.26
         ],
         [
-          941,
-          1113
+          558,
+          1509.96
         ],
         [
-          232,
-          1113
+          45,
+          1385.48
         ]
       ],
-      "aspect": 0.7041,
-      "placeholder": "/templates/framed-poster/placeholder.webp",
+      "aspect": 0.4689,
+      "surface": {
+        "width": 531,
+        "height": 1485
+      },
+      "placeholder": "/templates/phone-tilted/placeholder.webp",
       "thumb": {
-        "src": "/templates/framed-poster/thumb.webp",
-        "width": 480,
+        "src": "/templates/phone-tilted/thumb.webp",
+        "width": 285,
         "height": 720
       }
     },
     {
       "slug": "street-billboard",
       "title": "Street billboard",
-      "description": "A large billboard beside a city street at golden hour.",
+      "description": "A large billboard on a single pole against a clear sky.",
       "category": "outdoor",
       "width": 1536,
       "height": 1024,
+      "transparent": false,
       "scene": "/templates/street-billboard/scene.webp",
       "matte": {
         "src": "/templates/street-billboard/matte.png",
-        "x": 245,
-        "y": 46,
-        "width": 1131,
-        "height": 586
+        "x": 164,
+        "y": 106,
+        "width": 1241,
+        "height": 688
       },
       "quad": [
         [
-          254.01,
-          47.86
+          175.02,
+          109.79
         ],
         [
-          1363.06,
-          146.89
+          1383.83,
+          321.09
         ],
         [
-          1373.2,
-          628.67
+          1402.02,
+          793.9
         ],
         [
-          250.57,
-          594.89
+          168.83,
+          663.98
         ]
       ],
-      "aspect": 2.2278,
+      "aspect": 2.481,
+      "surface": {
+        "width": 1240,
+        "height": 554
+      },
       "placeholder": "/templates/street-billboard/placeholder.webp",
       "thumb": {
         "src": "/templates/street-billboard/thumb.webp",
         "width": 720,
         "height": 480
+      }
+    },
+    {
+      "slug": "phone-on-desk",
+      "title": "Phone on a desk",
+      "description": "A smartphone lying on a plain, light oak desk.",
+      "category": "phone",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "scene": "/templates/phone-on-desk/scene.webp",
+      "matte": {
+        "src": "/templates/phone-on-desk/matte.png",
+        "x": 162,
+        "y": 341,
+        "width": 694,
+        "height": 870
+      },
+      "quad": [
+        [
+          495.27,
+          335.68
+        ],
+        [
+          864.42,
+          427.96
+        ],
+        [
+          565.57,
+          1220.04
+        ],
+        [
+          148.22,
+          1094.84
+        ]
+      ],
+      "aspect": 0.4639,
+      "surface": {
+        "width": 436,
+        "height": 847
+      },
+      "placeholder": "/templates/phone-on-desk/placeholder.webp",
+      "thumb": {
+        "src": "/templates/phone-on-desk/thumb.webp",
+        "width": 480,
+        "height": 720
+      }
+    },
+    {
+      "slug": "framed-poster",
+      "title": "Framed poster",
+      "description": "A framed poster on a plain, empty wall.",
+      "category": "print",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "scene": "/templates/framed-poster/scene.webp",
+      "matte": {
+        "src": "/templates/framed-poster/matte.png",
+        "x": 175,
+        "y": 277,
+        "width": 674,
+        "height": 984
+      },
+      "quad": [
+        [
+          181,
+          283
+        ],
+        [
+          843,
+          283
+        ],
+        [
+          843,
+          1255
+        ],
+        [
+          181,
+          1255
+        ]
+      ],
+      "aspect": 0.6811,
+      "surface": {
+        "width": 662,
+        "height": 972
+      },
+      "placeholder": "/templates/framed-poster/placeholder.webp",
+      "thumb": {
+        "src": "/templates/framed-poster/thumb.webp",
+        "width": 480,
+        "height": 720
       }
     }
   ]

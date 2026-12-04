@@ -27,6 +27,11 @@ export interface TemplateDefinition {
   surface: string;
   /** Scene description. The key-colour instructions are appended automatically. */
   prompt: string;
+  /**
+   * Generate the subject cut out on a transparent background, so the finished
+   * mockup can be placed on anything. Exports keep the transparency.
+   */
+  transparent?: boolean;
   /** Override the estimated aspect ratio (width / height) of the surface. */
   aspect?: number;
   /**
@@ -47,79 +52,130 @@ export function buildPrompt(def: TemplateDefinition): string {
   const plain = def.key === "green" ? "green" : "magenta or pink";
   return [
     def.prompt.trim(),
-    `The ${def.surface} shows ONLY a perfectly flat, uniform, solid ${name} (${hex}) fill covering its entire area edge to edge, like a green screen prepared for compositing.`,
+    `The ${def.surface} shows ONLY a perfectly flat, uniform, solid, fully opaque ${name} (${hex}) fill covering its entire area edge to edge, like a green screen prepared for compositing.`,
     `There is no content, interface, text, icon, pattern, gradient, reflection, glare or shadow on the ${def.surface}.`,
     `The whole ${def.surface} is unobstructed and entirely inside the frame, with all four of its corners visible.`,
     `Nothing else in the image is ${plain}.`,
-    "Photorealistic product photography, soft natural light. No logos, no brand names and no text anywhere in the image.",
+    def.transparent
+      ? "An isolated product cutout on a fully transparent background: no backdrop, no surface, no floor and no cast shadow. Photorealistic, with soft even studio light."
+      : "A clean, minimal, uncluttered composition with plenty of empty space. Photorealistic product photography with soft, even light.",
+    "No logos, no brand names and no text anywhere in the image.",
   ].join(" ");
 }
 
 export const templates: TemplateDefinition[] = [
   {
-    slug: "phone-in-hand",
-    title: "Phone in hand",
-    description: "A hand holding a smartphone upright in a bright café.",
+    slug: "phone-front",
+    title: "Phone, front view",
+    description: "A smartphone seen straight on, cut out on a transparent background.",
     category: "phone",
     size: "1024x1536",
     key: "green",
+    transparent: true,
     surface: "phone screen",
     prompt:
-      "A hand holding a modern generic smartphone upright, facing the camera almost straight on, in front of a softly blurred bright café interior. The phone has thin black bezels and rounded screen corners. The fingers grip the sides and back of the phone and do not cover any part of the screen.",
+      "A single modern generic smartphone standing upright, seen exactly straight on from the front, centred with a margin around it. The phone has thin black bezels, a dark metal frame and rounded screen corners.",
   },
   {
     slug: "laptop-on-desk",
     title: "Laptop on a desk",
-    description: "An open laptop in a bright, minimal home office.",
+    description: "An open laptop on a plain white desk against an empty wall.",
     category: "laptop",
     size: "1536x1024",
     key: "green",
     surface: "laptop screen",
     prompt:
-      "An open generic silver laptop on a white desk in a bright minimalist home office, seen from the front at a slight three-quarter angle, with a mug and a closed notebook beside it. The laptop has thin black bezels around its screen.",
+      "An open generic silver laptop on a plain white desk in front of a plain, empty, light grey wall, seen from the front at a slight three-quarter angle. Nothing else is on the desk or in the frame. The laptop has thin black bezels around its screen.",
   },
   {
-    slug: "phone-on-desk",
-    title: "Phone on a desk",
-    description: "A smartphone lying on a light oak desk beside a coffee cup.",
+    slug: "phone-in-hand-cutout",
+    title: "Phone in hand, cutout",
+    description: "A hand holding a smartphone, cut out on a transparent background.",
+    category: "phone",
+    size: "1024x1536",
+    key: "green",
+    transparent: true,
+    surface: "phone screen",
+    prompt:
+      "A hand holding a single modern generic smartphone upright, facing the camera straight on, with the wrist and forearm running down to the bottom edge of the frame. The phone has thin black bezels and rounded screen corners. The fingers grip the sides and back of the phone and do not cover any part of the screen.",
+  },
+  {
+    slug: "laptop-front",
+    title: "Laptop, front view",
+    description: "An open laptop seen from the front, cut out on a transparent background.",
+    category: "laptop",
+    size: "1536x1024",
+    key: "green",
+    transparent: true,
+    surface: "laptop screen",
+    prompt:
+      "A single open generic silver laptop seen straight on from the front and very slightly from above, centred with a margin around it. The laptop has thin black bezels around its screen and a black keyboard.",
+  },
+  {
+    slug: "phone-in-hand",
+    title: "Phone in hand",
+    description: "A hand holding a smartphone against a plain studio backdrop.",
     category: "phone",
     size: "1024x1536",
     key: "green",
     surface: "phone screen",
     prompt:
-      "A modern generic smartphone lying flat on a light oak desk, seen from above at a slight angle, with a white ceramic cup of coffee and a pen beside it. The phone has thin black bezels and rounded screen corners.",
+      "A hand holding a modern generic smartphone upright, facing the camera almost straight on, against a plain, seamless, light warm-grey studio backdrop. Nothing else is in the frame. The phone has thin black bezels and rounded screen corners. The fingers grip the sides and back of the phone and do not cover any part of the screen.",
   },
   {
     slug: "tablet-on-table",
     title: "Tablet on a table",
-    description: "A tablet lying on a stone table with a stylus and an espresso.",
+    description: "A tablet lying on a plain, pale concrete surface.",
     category: "tablet",
     size: "1536x1024",
     key: "green",
     surface: "tablet screen",
     prompt:
-      "A generic tablet lying flat in landscape orientation on a grey stone table, photographed from directly above and rotated a few degrees, with a white stylus and a small cup of espresso nearby. The tablet has even black bezels and rounded screen corners.",
+      "A generic tablet lying flat in landscape orientation on a plain, smooth, pale grey concrete surface, photographed from directly above and rotated a few degrees, casting a soft shadow. Nothing else is in the frame. The tablet has even black bezels and rounded screen corners.",
   },
   {
-    slug: "framed-poster",
-    title: "Framed poster",
-    description: "A framed poster on a white wall above a wooden sideboard.",
-    category: "print",
+    slug: "phone-tilted",
+    title: "Phone, tilted",
+    description: "A smartphone turned at an angle, cut out on a transparent background.",
+    category: "phone",
     size: "1024x1536",
     key: "green",
-    surface: "poster inside the frame",
+    transparent: true,
+    surface: "phone screen",
     prompt:
-      "A large portrait poster in a thin black frame hanging on a white wall above a wooden sideboard, with a ceramic vase of dried beige pampas grass and a stack of books on the sideboard, seen straight on. The frame has no glass.",
+      "A single modern generic smartphone floating upright and turned about thirty degrees to the left in three-quarter perspective, so its right edge is nearer the camera, centred with a margin around it. The phone has thin black bezels, a dark metal frame and rounded screen corners.",
   },
   {
     slug: "street-billboard",
     title: "Street billboard",
-    description: "A large billboard beside a city street at golden hour.",
+    description: "A large billboard on a single pole against a clear sky.",
     category: "outdoor",
     size: "1536x1024",
     key: "magenta",
     surface: "billboard face",
     prompt:
-      "A large landscape billboard on a steel pole beside a city street at golden hour, seen from the pavement at a slight low angle, with office buildings, trees and a clear sky behind it. The billboard has a thin dark metal frame.",
+      "A large landscape billboard on a single steel pole against a clear, empty, pale blue sky, seen from below at a slight angle. Nothing else is in the frame: no buildings, no trees and no wires. The billboard has a thin dark metal frame.",
+  },
+  {
+    slug: "phone-on-desk",
+    title: "Phone on a desk",
+    description: "A smartphone lying on a plain, light oak desk.",
+    category: "phone",
+    size: "1024x1536",
+    key: "green",
+    surface: "phone screen",
+    prompt:
+      "A modern generic smartphone lying flat on a plain, light oak desk with fine, even grain, seen from above at a slight angle and casting a soft shadow. Nothing else is on the desk or in the frame. The phone has thin black bezels and rounded screen corners.",
+  },
+  {
+    slug: "framed-poster",
+    title: "Framed poster",
+    description: "A framed poster on a plain, empty wall.",
+    category: "print",
+    size: "1024x1536",
+    key: "green",
+    surface: "poster inside the frame",
+    prompt:
+      "A large portrait poster in a thin black frame hanging on a plain, empty, off-white wall, seen straight on in soft, even daylight. Nothing else is in the frame. The frame has no glass.",
   },
 ];

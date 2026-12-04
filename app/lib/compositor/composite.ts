@@ -5,7 +5,8 @@ export interface CompositeInput {
   /**
    * The template photo with the key colour already removed from the surface,
    * so the surface holds only what should stay on top of the content (bezel
-   * edges, reflections). It is not modified.
+   * edges, reflections). It may be transparent around its subject. It is not
+   * modified.
    */
   scene: Pixels;
   /**
@@ -192,6 +193,8 @@ export function composite(input: CompositeInput): Pixels {
       o[i] += r * strength;
       o[i + 1] += g * strength;
       o[i + 2] += b * strength;
+      // A transparent scene stays transparent, except where the content shows.
+      if (o[i + 3] < coverage) o[i + 3] = coverage;
     }
   }
 

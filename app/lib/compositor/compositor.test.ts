@@ -100,3 +100,15 @@ test("composite maps the design's corners to the quad's corners", () => {
   assert.deepEqual(pixel(out, 3, 3), [0, 0, 255]);
   assert.deepEqual(pixel(out, 3, 60), [255, 255, 255]);
 });
+
+test("composite keeps a cutout transparent except where the content shows", () => {
+  const scene = solid(20, 20, [0, 0, 0, 0]); // fully transparent
+  const matte = solid(10, 10, [255, 255, 255]);
+  matte.data.set([64, 64, 64, 255], 0);
+  const quad: Quad = [{ x: 5, y: 5 }, { x: 15, y: 5 }, { x: 15, y: 15 }, { x: 5, y: 15 }];
+  const out = composite({ scene, matte, matteX: 5, matteY: 5, quad, aspect: 1, content: solid(4, 4, [200, 100, 50]) });
+  const alpha = (x: number, y: number) => out.data[(y * 20 + x) * 4 + 3];
+  assert.equal(alpha(2, 2), 0);
+  assert.equal(alpha(10, 10), 255);
+  assert.equal(alpha(5, 5), 64);
+});

@@ -4,19 +4,20 @@
   "quality": "low",
   "size": "1536x1024",
   "key": "green",
-  "generatedAt": "2026-12-04T04:10:31.270Z",
+  "background": "opaque",
+  "generatedAt": "2026-12-04T07:03:53.434Z",
   "usage": {
-    "input_tokens": 173,
+    "input_tokens": 199,
     "input_tokens_details": {
       "image_tokens": 0,
-      "text_tokens": 173
+      "text_tokens": 199
     },
     "output_tokens": 664,
     "output_tokens_details": {
       "image_tokens": 664,
       "text_tokens": 0
     },
-    "total_tokens": 837
+    "total_tokens": 863
   },
-  "prompt": "An open generic silver laptop on a white desk in a bright minimalist home office, seen from the front at a slight three-quarter angle, with a mug and a closed notebook beside it. The laptop has thin black bezels around its screen. The laptop screen shows ONLY a perfectly flat, uniform, solid chroma-key green (#00FF00) fill covering its entire area edge to edge, like a green screen prepared for compositing. There is no content, interface, text, icon, pattern, gradient, reflection, glare or shadow on the laptop screen. The whole laptop screen is unobstructed and entirely inside the frame, with all four of its corners visible. Nothing else in the image is green. Photorealistic product photography, soft natural light. No logos, no brand names and no text anywhere in the image."
+  "prompt": "An open generic silver laptop on a plain white desk in front of a plain, empty, light grey wall, seen from the front at a slight three-quarter angle. Nothing else is on the desk or in the frame. The laptop has thin black bezels around its screen. The laptop screen shows ONLY a perfectly flat, uniform, solid, fully opaque chroma-key green (#00FF00) fill covering its entire area edge to edge, like a green screen prepared for compositing. There is no content, interface, text, icon, pattern, gradient, reflection, glare or shadow on the laptop screen. The whole laptop screen is unobstructed and entirely inside the frame, with all four of its corners visible. Nothing else in the image is green. A clean, minimal, uncluttered composition with plenty of empty space. Photorealistic product photography with soft, even light. No logos, no brand names and no text anywhere in the image."
 }

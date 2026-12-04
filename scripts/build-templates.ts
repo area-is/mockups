@@ -11,7 +11,7 @@ import { mkdir, rm, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { parseArgs } from "node:util";
-import sharp from "sharp";
+import sharp, { type Sharp } from "sharp";
 
 import { composite, estimateAspect, quadSize, type Pixels } from "../app/lib/compositor/index.ts";
 import type { TemplateManifest, TemplateRecord } from "../app/lib/templates.ts";
@@ -36,6 +36,64 @@ const fromPixels = (pixels: Pixels) =>
   sharp(Buffer.from(pixels.data.buffer, pixels.data.byteOffset, pixels.data.byteLength), {
     raw: { width: pixels.width, height: pixels.height, channels: 4 },
   });
+
+/**
+ * Cleans up the alpha channel of a generated cutout, in place. The image model
+ * paints "opaque" as roughly 253 of 255 and leaves specks of alpha 1 in the
+ * background; stretch both to true opaque and true transparent.
+ */
+function normalizeAlpha(image: Pixels): void {
+  const histogram = new Uint32Array(256);
+  for (let i = 3; i < image.data.length; i += 4) histogram[image.data[i]]++;
+  let solid = 0;
+  for (let a = 128; a < 256; a++) solid += histogram[a];
+  // The level that all but the faintest 2% of solid pixels reach.
+  let high = 255;
+  for (let a = 128, seen = 0; a < 256; a++) {
+    seen += histogram[a];
+    if (seen >= solid * 0.02) {
+      high = a;
+      break;
+    }
+  }
+  const low = 2;
+  for (let i = 3; i < image.data.length; i += 4) {
+    const a = image.data[i];
+    image.data[i] = a <= low ? 0 : a >= high ? 255 : Math.round(((a - low) / (high - low)) * 255);
+  }
+}
+
+/** Bounding box of the pixels that are not fully transparent, with a margin. */
+function subjectBounds(image: Pixels, margin: number) {
+  let minX = image.width, minY = image.height, maxX = -1, maxY = -1;
+  for (let y = 0; y < image.height; y++) {
+    for (let x = 0; x < image.width; x++) {
+      if (image.data[(y * image.width + x) * 4 + 3] <= 8) continue;
+      if (x < minX) minX = x;
+      if (x > maxX) maxX = x;
+      if (y < minY) minY = y;
+      if (y > maxY) maxY = y;
+    }
+  }
+  if (maxX < 0) throw new Error("The image is fully transparent.");
+  const left = Math.max(0, minX - margin);
+  const top = Math.max(0, minY - margin);
+  return {
+    left,
+    top,
+    width: Math.min(image.width, maxX + 1 + margin) - left,
+    height: Math.min(image.height, maxY + 1 + margin) - top,
+  };
+}
+
+function crop(image: Pixels, box: { left: number; top: number; width: number; height: number }): Pixels {
+  const data = new Uint8ClampedArray(box.width * box.height * 4);
+  for (let y = 0; y < box.height; y++) {
+    const start = ((y + box.top) * image.width + box.left) * 4;
+    data.set(image.data.subarray(start, start + box.width * 4), y * box.width * 4);
+  }
+  return { width: box.width, height: box.height, data };
+}
 
 /** A wallpaper-style gradient, so templates look finished before a design is added. */
 function placeholderSvg(width: number, height: number, seed: number): string {
@@ -65,14 +123,33 @@ async function build(def: (typeof templates)[number], index: number): Promise<Te
   if (!existsSync(sourcePath)) throw new Error(`${def.slug}: no source image. Run "npm run templates:generate" first.`);
 
   const source = await readPixels(sourcePath);
-  const keyed = keyOut(source, def.key, def.rotate);
+  const transparent = def.transparent ?? false;
+  if (transparent) normalizeAlpha(source);
+  let keyed = keyOut(source, def.key, def.rotate);
+  // Estimated before any cropping: the estimate assumes the lens points at the image centre.
   const aspect = def.aspect ?? estimateAspect(keyed.quad, source.width, source.height);
+  const sourceQuad = keyed.quad;
+
+  if (transparent) {
+    // Trim a cutout to its subject, so exports carry no wasted margin.
+    const box = subjectBounds(keyed.scene, Math.round(Math.max(source.width, source.height) * 0.02));
+    keyed = {
+      ...keyed,
+      scene: crop(keyed.scene, box),
+      matteX: keyed.matteX - box.left,
+      matteY: keyed.matteY - box.top,
+      quad: keyed.quad.map((p) => ({ x: p.x - box.left, y: p.y - box.top })) as unknown as typeof keyed.quad,
+    };
+  }
+  const { scene } = keyed;
+  /** Flatten an opaque template; keep the alpha channel of a cutout. */
+  const finish = (image: Sharp) => (transparent ? image : image.removeAlpha());
 
   const outDir = join(PUBLIC_DIR, def.slug);
   await rm(outDir, { recursive: true, force: true });
   await mkdir(outDir, { recursive: true });
 
-  await fromPixels(keyed.scene).removeAlpha().webp({ quality: 92, effort: 6 }).toFile(join(outDir, "scene.webp"));
+  await finish(fromPixels(scene)).webp({ quality: 92, alphaQuality: 100, effort: 6 }).toFile(join(outDir, "scene.webp"));
   await fromPixels(keyed.matte)
     .extractChannel(0)
     .toColourspace("b-w")
@@ -86,22 +163,25 @@ async function build(def: (typeof templates)[number], index: number): Promise<Te
 
   // The thumbnail is rendered by the same compositor the app uses.
   const finished = composite({ ...keyed, aspect, content: await readPixels(await placeholder.png().toBuffer()) });
-  const thumb = await fromPixels(finished)
-    .removeAlpha()
+  // A cutout's thumbnail is trimmed tight, so its subject lines up with the gallery grid.
+  const thumbSource = transparent ? crop(finished, subjectBounds(finished, 0)) : finished;
+  const thumb = await finish(fromPixels(thumbSource))
     .resize({ width: THUMB_SIZE, height: THUMB_SIZE, fit: "inside" })
-    .webp({ quality: 84 })
+    .webp({ quality: 84, alphaQuality: 100 })
     .toFile(join(outDir, "thumb.webp"));
 
   if (args.debug) {
     await mkdir(args.debug, { recursive: true });
-    const points = keyed.quad.map((p) => `${p.x},${p.y}`).join(" ");
+    const points = sourceQuad.map((p) => `${p.x},${p.y}`).join(" ");
     const overlay = `<svg xmlns="http://www.w3.org/2000/svg" width="${source.width}" height="${source.height}">
       <polygon points="${points}" fill="none" stroke="#ff0033" stroke-width="2"/>
-      ${keyed.quad.map((p, i) => `<circle cx="${p.x}" cy="${p.y}" r="7" fill="${["#ff0033", "#ffd400", "#00b7ff", "#ffffff"][i]}" stroke="#000"/>`).join("")}
+      ${sourceQuad.map((p, i) => `<circle cx="${p.x}" cy="${p.y}" r="7" fill="${["#ff0033", "#ffd400", "#00b7ff", "#ffffff"][i]}" stroke="#000"/>`).join("")}
     </svg>`;
-    await sharp(sourcePath).composite([{ input: Buffer.from(overlay) }]).jpeg({ quality: 90 }).toFile(join(args.debug, `${def.slug}-corners.jpg`));
-    await fromPixels(finished).removeAlpha().jpeg({ quality: 92 }).toFile(join(args.debug, `${def.slug}-result.jpg`));
-    await fromPixels(keyed.scene).removeAlpha().jpeg({ quality: 92 }).toFile(join(args.debug, `${def.slug}-scene.jpg`));
+    await fromPixels(source).flatten({ background: "#808080" }).composite([{ input: Buffer.from(overlay) }]).jpeg({ quality: 90 }).toFile(join(args.debug, `${def.slug}-corners.jpg`));
+    // Flattened onto mid-grey, so transparent areas are easy to tell apart.
+    const flat = { background: "#808080" };
+    await fromPixels(finished).flatten(flat).jpeg({ quality: 92 }).toFile(join(args.debug, `${def.slug}-result.jpg`));
+    await fromPixels(scene).flatten(flat).jpeg({ quality: 92 }).toFile(join(args.debug, `${def.slug}-scene.jpg`));
   }
 
   const size = quadSize(keyed.quad);
@@ -116,12 +196,14 @@ async function build(def: (typeof templates)[number], index: number): Promise<Te
     title: def.title,
     description: def.description,
     category: def.category,
-    width: source.width,
-    height: source.height,
+    width: scene.width,
+    height: scene.height,
+    transparent,
     scene: url("scene.webp"),
     matte: { src: url("matte.png"), x: keyed.matteX, y: keyed.matteY, width: keyed.matte.width, height: keyed.matte.height },
     quad: keyed.quad.map((p) => [p.x, p.y]) as TemplateRecord["quad"],
     aspect: Math.round(aspect * 10000) / 10000,
+    surface: { width: Math.round(size.width), height: Math.round(size.height) },
     placeholder: url("placeholder.webp"),
     thumb: { src: url("thumb.webp"), width: thumb.width, height: thumb.height },
   };
