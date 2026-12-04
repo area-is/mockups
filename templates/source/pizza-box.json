@@ -1,0 +1,23 @@
+{
+  "slug": "pizza-box",
+  "model": "gpt-image-2.6-sunburst",
+  "quality": "low",
+  "size": "1024x1024",
+  "key": "green",
+  "background": "opaque",
+  "generatedAt": "2026-12-04T14:58:34.251Z",
+  "usage": {
+    "input_tokens": 205,
+    "input_tokens_details": {
+      "image_tokens": 0,
+      "text_tokens": 205
+    },
+    "output_tokens": 824,
+    "output_tokens_details": {
+      "image_tokens": 824,
+      "text_tokens": 0
+    },
+    "total_tokens": 1029
+  },
+  "prompt": "A single closed square cardboard pizza box lying on a plain white table, photographed from above at a slight angle and rotated a few degrees, casting a soft shadow. The sides of the box are plain brown cardboard. Nothing else is in the frame. The top of the pizza box lid shows ONLY a perfectly flat, uniform, solid, fully opaque chroma-key green (#00FF00) fill covering its entire area edge to edge, like a green screen prepared for compositing. There is no content, interface, text, icon, pattern, gradient, reflection, glare or shadow on the top of the pizza box lid. The whole top of the pizza box lid is unobstructed and entirely inside the frame, with all four of its corners visible. Nothing else in the image is green. A clean, minimal, uncluttered composition with plenty of empty space. Photorealistic product photography with soft, even light. No logos, no brand names and no text anywhere in the image."
+}

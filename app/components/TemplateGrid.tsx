@@ -18,6 +18,11 @@ export const CATEGORY_LABELS: Record<string, string> = {
   laptop: "Laptop",
   tablet: "Tablet",
   print: "Print",
+  stationery: "Stationery",
+  packaging: "Packaging",
+  apparel: "Apparel",
+  home: "Home",
+  signage: "Signage",
   outdoor: "Outdoor",
 };
 

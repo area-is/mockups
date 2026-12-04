@@ -1,0 +1,23 @@
+{
+  "slug": "instant-photo",
+  "model": "gpt-image-2.6-sunburst",
+  "quality": "low",
+  "size": "1024x1024",
+  "key": "green",
+  "background": "opaque",
+  "generatedAt": "2026-12-04T14:58:08.636Z",
+  "usage": {
+    "input_tokens": 226,
+    "input_tokens_details": {
+      "image_tokens": 0,
+      "text_tokens": 226
+    },
+    "output_tokens": 824,
+    "output_tokens_details": {
+      "image_tokens": 824,
+      "text_tokens": 0
+    },
+    "total_tokens": 1050
+  },
+  "prompt": "A single instant-film photo print with a plain white border that is wider at the bottom, lying flat on a plain, smooth, pale grey surface, photographed from directly above and rotated a few degrees, casting a soft shadow. Nothing else is in the frame. The square photo area of the instant print, inside its white border shows ONLY a perfectly flat, uniform, solid, fully opaque chroma-key green (#00FF00) fill covering its entire area edge to edge, like a green screen prepared for compositing. There is no content, interface, text, icon, pattern, gradient, reflection, glare or shadow on the square photo area of the instant print, inside its white border. The whole square photo area of the instant print, inside its white border is unobstructed and entirely inside the frame, with all four of its corners visible. Nothing else in the image is green. A clean, minimal, uncluttered composition with plenty of empty space. Photorealistic product photography with soft, even light. No logos, no brand names and no text anywhere in the image."
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "product-box",
+  "model": "gpt-image-2.6-sunburst",
+  "quality": "low",
+  "size": "1024x1024",
+  "key": "green",
+  "background": "opaque",
+  "generatedAt": "2026-12-04T14:58:25.367Z",
+  "usage": {
+    "input_tokens": 209,
+    "input_tokens_details": {
+      "image_tokens": 0,
+      "text_tokens": 209
+    },
+    "output_tokens": 824,
+    "output_tokens_details": {
+      "image_tokens": 824,
+      "text_tokens": 0
+    },
+    "total_tokens": 1033
+  },
+  "prompt": "A single tall rectangular retail product box standing on a plain white surface against a plain, seamless, light grey backdrop, turned to show its front face and one side at a three-quarter angle. The side and top of the box are plain white. Nothing else is in the frame. The front face of the box shows ONLY a perfectly flat, uniform, solid, fully opaque chroma-key green (#00FF00) fill covering its entire area edge to edge, like a green screen prepared for compositing. There is no content, interface, text, icon, pattern, gradient, reflection, glare or shadow on the front face of the box. The whole front face of the box is unobstructed and entirely inside the frame, with all four of its corners visible. Nothing else in the image is green. A clean, minimal, uncluttered composition with plenty of empty space. Photorealistic product photography with soft, even light. No logos, no brand names and no text anywhere in the image."
+}

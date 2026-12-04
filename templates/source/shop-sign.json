@@ -1,0 +1,23 @@
+{
+  "slug": "shop-sign",
+  "model": "gpt-image-2.6-sunburst",
+  "quality": "low",
+  "size": "1536x1024",
+  "key": "green",
+  "background": "opaque",
+  "generatedAt": "2026-12-04T14:59:12.289Z",
+  "usage": {
+    "input_tokens": 208,
+    "input_tokens_details": {
+      "image_tokens": 0,
+      "text_tokens": 208
+    },
+    "output_tokens": 664,
+    "output_tokens_details": {
+      "image_tokens": 664,
+      "text_tokens": 0
+    },
+    "total_tokens": 872
+  },
+  "prompt": "A plain, white-painted shopfront with a dark grey door and one large window, seen straight on, with a long rectangular sign board mounted flat on the wall above the door and window. There are no plants, people or other signs. Nothing else is in the frame. The sign board above the door shows ONLY a perfectly flat, uniform, solid, fully opaque chroma-key green (#00FF00) fill covering its entire area edge to edge, like a green screen prepared for compositing. There is no content, interface, text, icon, pattern, gradient, reflection, glare or shadow on the sign board above the door. The whole sign board above the door is unobstructed and entirely inside the frame, with all four of its corners visible. Nothing else in the image is green. A clean, minimal, uncluttered composition with plenty of empty space. Photorealistic product photography with soft, even light. No logos, no brand names and no text anywhere in the image."
+}

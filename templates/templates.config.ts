@@ -8,7 +8,17 @@
 
 export type KeyColor = "green" | "magenta";
 
-export type TemplateCategory = "phone" | "laptop" | "tablet" | "print" | "outdoor";
+export type TemplateCategory =
+  | "phone"
+  | "laptop"
+  | "tablet"
+  | "print"
+  | "stationery"
+  | "packaging"
+  | "apparel"
+  | "home"
+  | "signage"
+  | "outdoor";
 
 export interface TemplateDefinition {
   /** URL slug and asset folder name. */
@@ -177,5 +187,455 @@ export const templates: TemplateDefinition[] = [
     surface: "poster inside the frame",
     prompt:
       "A large portrait poster in a thin black frame hanging on a plain, empty, off-white wall, seen straight on in soft, even daylight. Nothing else is in the frame. The frame has no glass.",
+  },
+  {
+    slug: "business-card",
+    title: "Business card",
+    description: "A business card on a small stack, on a plain grey surface.",
+    category: "print",
+    size: "1536x1024",
+    key: "green",
+    surface: "front of the top business card",
+    prompt:
+      "A single standard business card lying on top of a small, neat stack of plain white business cards on a plain, smooth, light grey surface, photographed from above at a slight angle and rotated a few degrees, casting a soft shadow. Nothing else is in the frame. The cards in the stack below are plain white.",
+  },
+  {
+    slug: "postcard",
+    title: "Postcard",
+    description: "A postcard lying on a plain linen tablecloth.",
+    category: "print",
+    size: "1536x1024",
+    key: "green",
+    surface: "front of the postcard",
+    prompt:
+      "A single landscape postcard lying flat on a plain, smooth, off-white linen tablecloth, photographed from directly above and rotated a few degrees, casting a soft shadow. Nothing else is in the frame.",
+  },
+  {
+    slug: "flyer-in-hand",
+    title: "Flyer in hand",
+    description: "A hand holding a flyer against a plain studio backdrop.",
+    category: "print",
+    size: "1024x1536",
+    key: "green",
+    surface: "front of the flyer",
+    prompt:
+      "A hand holding a single stiff A5 flyer upright from behind, gripping its bottom edge with the fingers behind the paper so that the whole front of the flyer is visible, facing the camera almost straight on, against a plain, seamless, light grey studio backdrop. Nothing else is in the frame.",
+  },
+  {
+    slug: "poster-on-wall",
+    title: "Poster on a concrete wall",
+    description: "A paper poster pasted flat on a plain concrete wall.",
+    category: "print",
+    size: "1024x1536",
+    key: "green",
+    surface: "poster",
+    prompt:
+      "A single large portrait paper poster pasted perfectly flat onto a plain, smooth, light grey concrete wall, seen straight on in soft daylight. Nothing else is on the wall or in the frame.",
+  },
+  {
+    slug: "magazine",
+    title: "Magazine on a table",
+    description: "A closed magazine lying on a plain white table.",
+    category: "print",
+    size: "1536x1024",
+    key: "green",
+    surface: "front cover of the magazine",
+    prompt:
+      "A single closed portrait magazine lying flat on a plain white table, photographed from above at a slight angle and rotated a few degrees, casting a soft shadow. The magazine's spine and page edges are white. Nothing else is in the frame.",
+  },
+  {
+    slug: "hardcover-book",
+    title: "Hardcover book",
+    description: "A hardcover book standing upright against a plain wall.",
+    category: "print",
+    size: "1024x1536",
+    key: "green",
+    surface: "front cover of the book",
+    prompt:
+      "A single closed hardcover book standing upright on a plain, light wooden surface against a plain, empty, off-white wall, turned slightly to the left so its front cover faces the camera at a gentle angle and a little of its plain white spine is visible. Nothing else is in the frame.",
+  },
+  {
+    slug: "paperback-in-hand",
+    title: "Paperback in hand",
+    description: "A hand holding a paperback book against a plain studio backdrop.",
+    category: "print",
+    size: "1024x1536",
+    key: "green",
+    surface: "front cover of the book",
+    prompt:
+      "A hand holding a single closed paperback book upright, with the fingers wrapped around its spine and back cover so that no part of the front cover is covered, facing the camera almost straight on, against a plain, seamless, warm light grey studio backdrop. Nothing else is in the frame.",
+  },
+  {
+    slug: "record-sleeve",
+    title: "Record sleeve",
+    description: "A square record sleeve leaning against a plain wall.",
+    category: "print",
+    size: "1024x1024",
+    key: "green",
+    surface: "front of the record sleeve",
+    prompt:
+      "A single square vinyl record sleeve standing on a plain, light oak floor and leaning against a plain, empty, white wall, seen from the front at a slight angle. No record is visible. Nothing else is in the frame.",
+  },
+  {
+    slug: "menu-card",
+    title: "Menu card",
+    description: "A menu card lying on a white marble table.",
+    category: "print",
+    size: "1024x1536",
+    key: "green",
+    surface: "menu card",
+    prompt:
+      "A single tall rectangular menu card lying flat on a plain white marble table with faint grey veins, photographed from above at a slight angle and rotated a few degrees, casting a soft shadow. Nothing else is on the table or in the frame.",
+  },
+  {
+    slug: "instant-photo",
+    title: "Instant photo",
+    description: "An instant photo print lying on a plain surface.",
+    category: "print",
+    size: "1024x1024",
+    key: "green",
+    surface: "square photo area of the instant print, inside its white border",
+    prompt:
+      "A single instant-film photo print with a plain white border that is wider at the bottom, lying flat on a plain, smooth, pale grey surface, photographed from directly above and rotated a few degrees, casting a soft shadow. Nothing else is in the frame.",
+  },
+  {
+    slug: "greeting-card",
+    title: "Greeting card",
+    description: "A folded greeting card standing on a plain white table.",
+    category: "stationery",
+    size: "1536x1024",
+    key: "green",
+    surface: "front panel of the card",
+    prompt:
+      "A single folded portrait greeting card standing upright and slightly open on a plain white table in front of a plain, empty, light grey wall, turned so its front panel faces the camera at a gentle angle. The inside edge of the card is white. Nothing else is in the frame.",
+  },
+  {
+    slug: "letter-on-desk",
+    title: "Letter on a desk",
+    description: "A sheet of A4 paper lying on a plain oak desk.",
+    category: "stationery",
+    size: "1024x1536",
+    key: "green",
+    surface: "sheet of paper",
+    prompt:
+      "A single sheet of A4 paper lying perfectly flat on a plain, light oak desk, photographed from directly above and rotated a few degrees, casting a very soft shadow. Nothing else is on the desk or in the frame.",
+  },
+  {
+    slug: "envelope",
+    title: "Envelope",
+    description: "The front of an envelope on a plain grey surface.",
+    category: "stationery",
+    size: "1536x1024",
+    key: "green",
+    surface: "front of the envelope",
+    prompt:
+      "A single closed rectangular envelope lying flat, front side up, on a plain, smooth, light grey surface, photographed from directly above and rotated a few degrees, casting a soft shadow. Nothing else is in the frame.",
+  },
+  {
+    slug: "notebook",
+    title: "Notebook",
+    description: "A closed notebook lying on a plain white desk.",
+    category: "stationery",
+    size: "1536x1024",
+    key: "green",
+    surface: "front cover of the notebook",
+    prompt:
+      "A single closed A5 notebook with a plain, smooth cover and rounded corners lying flat on a plain white desk, photographed from above at a slight angle and rotated a few degrees, casting a soft shadow. There is no elastic band, ribbon or pen. Nothing else is in the frame.",
+  },
+  {
+    slug: "product-box",
+    title: "Product box",
+    description: "A retail box standing against a plain studio backdrop.",
+    category: "packaging",
+    size: "1024x1024",
+    key: "green",
+    surface: "front face of the box",
+    prompt:
+      "A single tall rectangular retail product box standing on a plain white surface against a plain, seamless, light grey backdrop, turned to show its front face and one side at a three-quarter angle. The side and top of the box are plain white. Nothing else is in the frame.",
+  },
+  {
+    slug: "shipping-box",
+    title: "Shipping box",
+    description: "A cardboard shipping box on a plain concrete floor.",
+    category: "packaging",
+    size: "1536x1024",
+    key: "green",
+    surface: "large front side of the box",
+    prompt:
+      "A single closed brown corrugated cardboard shipping box standing on a plain, pale concrete floor against a plain, empty, white wall, seen at a three-quarter angle from slightly above. There is no tape, label or printing on the box. Nothing else is in the frame.",
+  },
+  {
+    slug: "pizza-box",
+    title: "Pizza box",
+    description: "A closed pizza box lying on a plain white table.",
+    category: "packaging",
+    size: "1024x1024",
+    key: "green",
+    surface: "top of the pizza box lid",
+    prompt:
+      "A single closed square cardboard pizza box lying on a plain white table, photographed from above at a slight angle and rotated a few degrees, casting a soft shadow. The sides of the box are plain brown cardboard. Nothing else is in the frame.",
+  },
+  {
+    slug: "shopping-bag",
+    title: "Paper shopping bag",
+    description: "A paper shopping bag standing against a plain wall.",
+    category: "packaging",
+    size: "1024x1536",
+    key: "green",
+    surface: "front face of the bag",
+    prompt:
+      "A single paper shopping bag with twisted paper handles standing upright on a plain, light concrete floor against a plain, empty, white wall, seen from the front at a slight angle. The handles, sides and folds of the bag are plain white. Nothing else is in the frame.",
+  },
+  {
+    slug: "t-shirt",
+    title: "T-shirt, flat lay",
+    description: "A white T-shirt laid flat, with a print area on the chest.",
+    category: "apparel",
+    size: "1024x1536",
+    key: "green",
+    surface: "rectangular print area on the front of the T-shirt",
+    prompt:
+      "A single plain white crew-neck T-shirt laid perfectly flat and smooth on a plain, light grey surface, photographed from directly above, with a large rectangular print area centred on the chest. Nothing else is in the frame.",
+  },
+  {
+    slug: "tote-bag",
+    title: "Tote bag",
+    description: "A canvas tote bag hanging on a plain wall.",
+    category: "apparel",
+    size: "1024x1536",
+    key: "green",
+    surface: "rectangular print area on the front of the tote bag",
+    prompt:
+      "A single natural off-white canvas tote bag hanging by its handles from a small black hook on a plain, empty, light grey wall, seen straight on, with a large rectangular print area in the middle of its front. Nothing else is in the frame.",
+  },
+  {
+    slug: "canvas-print",
+    title: "Canvas print",
+    description: "A canvas print leaning against a plain white wall.",
+    category: "home",
+    size: "1024x1536",
+    key: "green",
+    surface: "front of the canvas",
+    prompt:
+      "A single large portrait gallery-wrapped canvas standing on a plain, light oak floor and leaning against a plain, empty, white wall, seen from the front at a slight angle. The edges of the canvas are plain white. Nothing else is in the frame.",
+  },
+  {
+    slug: "framed-print-landscape",
+    title: "Framed print, landscape",
+    description: "A landscape print with a white mat in an oak frame on a plain wall.",
+    category: "home",
+    size: "1536x1024",
+    key: "green",
+    surface: "artwork inside the white mat",
+    prompt:
+      "A single landscape framed print with a wide white mat in a thin light oak frame hanging on a plain, empty, warm white wall, seen straight on in soft daylight. The frame has no glass. Nothing else is in the frame.",
+  },
+  {
+    slug: "cushion",
+    title: "Cushion",
+    description: "A square cushion on a plain grey sofa.",
+    category: "home",
+    size: "1024x1024",
+    key: "green",
+    surface: "front of the cushion",
+    prompt:
+      "A single firm square cushion standing upright on a plain, light grey fabric sofa, seen straight on, its front face flat and smooth with neat seams. Nothing else is in the frame.",
+  },
+  {
+    slug: "rug",
+    title: "Rug",
+    description: "A rectangular rug on an oak floor, seen from above.",
+    category: "home",
+    size: "1536x1024",
+    key: "green",
+    surface: "top of the rug",
+    prompt:
+      "A single rectangular flat-woven rug with no fringe lying flat on a plain, light oak floor, photographed from directly above and rotated a few degrees. Nothing else is in the frame.",
+  },
+  {
+    slug: "shop-sign",
+    title: "Shop sign",
+    description: "A sign board above the door of a plain white shopfront.",
+    category: "signage",
+    size: "1536x1024",
+    key: "green",
+    surface: "sign board above the door",
+    prompt:
+      "A plain, white-painted shopfront with a dark grey door and one large window, seen straight on, with a long rectangular sign board mounted flat on the wall above the door and window. There are no plants, people or other signs. Nothing else is in the frame.",
+  },
+  {
+    slug: "sidewalk-sign",
+    title: "Sidewalk sign",
+    description: "An A-frame sign on a plain stone pavement.",
+    category: "signage",
+    size: "1024x1536",
+    key: "green",
+    surface: "front panel of the sign, inside its wooden frame",
+    prompt:
+      "A single wooden A-frame sidewalk sign standing on a plain, light grey stone pavement in front of a plain, white-painted wall, seen from the front at a slight angle. The frame of the sign is natural light wood. Nothing else is in the frame.",
+  },
+  {
+    slug: "roll-up-banner",
+    title: "Roll-up banner",
+    description: "A roll-up banner stand in an empty room.",
+    category: "signage",
+    size: "1024x1536",
+    key: "green",
+    surface: "banner",
+    prompt:
+      "A single roll-up banner stand on a plain, light grey floor in an empty room with a plain white wall, seen from the front at a slight angle. The banner is tall and portrait, with a silver base below it and a thin silver rail along its top edge. Nothing else is in the frame.",
+  },
+  {
+    slug: "bus-shelter",
+    title: "Bus shelter poster",
+    description: "A poster panel in a bus shelter on an empty street.",
+    category: "outdoor",
+    size: "1536x1024",
+    key: "green",
+    surface: "poster in the shelter's display panel",
+    prompt:
+      "A modern glass bus shelter with a large portrait poster display panel at one end, on a clean, empty pavement in front of a plain, light grey building wall, on an overcast day, seen from the front at a slight angle. There are no people, plants, trees, cars or other signs. Nothing else is in the frame.",
+  },
+  {
+    slug: "building-banner",
+    title: "Building banner",
+    description: "A tall banner on a plain concrete building against the sky.",
+    category: "outdoor",
+    size: "1024x1536",
+    key: "green",
+    surface: "banner",
+    prompt:
+      "A tall vertical fabric banner stretched flat on the plain, light grey concrete facade of a modern building, seen from street level looking slightly up, against a clear, pale blue sky. There are no windows near the banner, no trees, no people and no other signs. Nothing else is in the frame.",
+  },
+  {
+    slug: "box-truck",
+    title: "Box truck",
+    description: "A white box truck parked on an empty street.",
+    category: "outdoor",
+    size: "1536x1024",
+    key: "green",
+    surface: "large flat side panel of the truck's cargo box",
+    prompt:
+      "A white box truck parked on a clean, empty street in front of a plain, light grey building wall, seen from the side at a slight angle so the large flat side of its cargo box faces the camera. There are no people, plants or other vehicles. Nothing else is in the frame.",
+  },
+  {
+    slug: "hardcover-book-cutout",
+    title: "Hardcover book, cutout",
+    description: "A hardcover book, cut out on a transparent background.",
+    category: "print",
+    size: "1024x1536",
+    key: "green",
+    transparent: true,
+    surface: "front cover of the book",
+    prompt:
+      "A single closed hardcover book standing upright, turned slightly to the left so its front cover faces the camera at a gentle angle and a little of its plain white spine is visible, centred with a margin around it.",
+  },
+  {
+    slug: "magazine-cutout",
+    title: "Magazine, cutout",
+    description: "A magazine, cut out on a transparent background.",
+    category: "print",
+    size: "1024x1536",
+    key: "green",
+    transparent: true,
+    surface: "front cover of the magazine",
+    prompt:
+      "A single closed portrait magazine floating upright and tilted slightly back, seen from the front at a gentle angle, centred with a margin around it. The spine and page edges are white.",
+  },
+  {
+    slug: "business-card-cutout",
+    title: "Business card, cutout",
+    description: "A business card, cut out on a transparent background.",
+    category: "print",
+    size: "1536x1024",
+    key: "green",
+    transparent: true,
+    surface: "front of the business card",
+    prompt:
+      "A single standard business card floating and tilted in gentle perspective, seen from slightly above, centred with a generous margin around it. The card has a little visible thickness with white edges.",
+  },
+  {
+    slug: "record-sleeve-cutout",
+    title: "Record sleeve, cutout",
+    description: "A square record sleeve, cut out on a transparent background.",
+    category: "print",
+    size: "1024x1024",
+    key: "green",
+    transparent: true,
+    surface: "front of the record sleeve",
+    prompt:
+      "A single square vinyl record sleeve standing upright, turned slightly so it is seen at a gentle angle, centred with a margin around it. No record is visible.",
+  },
+  {
+    slug: "greeting-card-cutout",
+    title: "Greeting card, cutout",
+    description: "A folded greeting card, cut out on a transparent background.",
+    category: "stationery",
+    size: "1024x1024",
+    key: "green",
+    transparent: true,
+    surface: "front panel of the card",
+    prompt:
+      "A single folded portrait greeting card standing upright and slightly open, turned so its front panel faces the camera at a gentle angle, centred with a margin around it. The inside edge of the card is white.",
+  },
+  {
+    slug: "product-box-cutout",
+    title: "Product box, cutout",
+    description: "A retail box, cut out on a transparent background.",
+    category: "packaging",
+    size: "1024x1024",
+    key: "green",
+    transparent: true,
+    surface: "front face of the box",
+    prompt:
+      "A single tall rectangular retail product box standing, turned to show its front face and one side at a three-quarter angle, centred with a margin around it. The side and top of the box are plain white.",
+  },
+  {
+    slug: "shopping-bag-cutout",
+    title: "Paper shopping bag, cutout",
+    description: "A paper shopping bag, cut out on a transparent background.",
+    category: "packaging",
+    size: "1024x1536",
+    key: "green",
+    transparent: true,
+    surface: "front face of the bag",
+    prompt:
+      "A single paper shopping bag with twisted paper handles standing upright, seen from the front at a slight angle, centred with a margin around it. The handles, sides and folds of the bag are plain white.",
+  },
+  {
+    slug: "t-shirt-cutout",
+    title: "T-shirt, cutout",
+    description: "A white T-shirt with a chest print area, cut out on a transparent background.",
+    category: "apparel",
+    size: "1024x1536",
+    key: "green",
+    transparent: true,
+    surface: "rectangular print area on the front of the T-shirt",
+    prompt:
+      "A single plain white crew-neck T-shirt laid flat and smooth, seen from directly above, with a large rectangular print area centred on the chest, centred with a margin around it.",
+  },
+  {
+    slug: "tote-bag-cutout",
+    title: "Tote bag, cutout",
+    description: "A canvas tote bag, cut out on a transparent background.",
+    category: "apparel",
+    size: "1024x1536",
+    key: "green",
+    transparent: true,
+    surface: "rectangular print area on the front of the tote bag",
+    prompt:
+      "A single natural off-white canvas tote bag hanging straight with its handles up, seen straight on, with a large rectangular print area in the middle of its front, centred with a margin around it.",
+  },
+  {
+    slug: "roll-up-banner-cutout",
+    title: "Roll-up banner, cutout",
+    description: "A roll-up banner stand, cut out on a transparent background.",
+    category: "signage",
+    size: "1024x1536",
+    key: "green",
+    transparent: true,
+    surface: "banner",
+    prompt:
+      "A single roll-up banner stand seen from the front at a slight angle, centred with a margin around it. The banner is tall and portrait, with a silver base below it and a thin silver rail along its top edge.",
   },
 ];

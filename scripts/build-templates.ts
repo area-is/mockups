@@ -131,9 +131,11 @@ function placeholderSvg(width: number, height: number, label: string, seed: numb
   ];
   const { glow, accent } = layouts[seed % layouts.length];
 
-  // Size the label to the shorter side, but never wider than two thirds of the design.
+  // Size the label to the design's area, so long thin designs (a shop sign)
+  // still get a readable label, but keep it within two thirds of the width
+  // and a third of the height.
   const perEm = labelFont.getAdvanceWidth(label, 1);
-  const fontSize = Math.min(Math.min(width, height) * 0.09, (width * 0.66) / perEm);
+  const fontSize = Math.min(Math.sqrt(width * height) * 0.07, (width * 0.66) / perEm, height / 3);
   const capHeight = ((labelFont.tables.os2?.sCapHeight ?? 730) / labelFont.unitsPerEm) * fontSize;
   const x = (width - perEm * fontSize) / 2;
   const baseline = (height + capHeight) / 2;
