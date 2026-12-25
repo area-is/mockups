@@ -1,4 +1,4 @@
-export { composite, fitContent, type CompositeInput } from "./composite.ts";
+export { composite, fitContent, movableAxes, type CompositeInput } from "./composite.ts";
 export {
   applyHomography,
   estimateAspect,

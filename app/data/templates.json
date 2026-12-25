@@ -40,6 +40,7 @@
         "width": 689,
         "height": 1425
       },
+      "surfaceColor": "#000000",
       "placeholder": "/templates/phone-front/placeholder.webp",
       "thumb": {
         "src": "/templates/phone-front/thumb.webp",
@@ -86,6 +87,7 @@
         "width": 741,
         "height": 496
       },
+      "surfaceColor": "#000000",
       "placeholder": "/templates/laptop-on-desk/placeholder.webp",
       "thumb": {
         "src": "/templates/laptop-on-desk/thumb.webp",
@@ -132,6 +134,7 @@
         "width": 490,
         "height": 995
       },
+      "surfaceColor": "#000000",
       "placeholder": "/templates/phone-in-hand-cutout/placeholder.webp",
       "thumb": {
         "src": "/templates/phone-in-hand-cutout/thumb.webp",
@@ -178,6 +181,7 @@
         "width": 1127,
         "height": 656
       },
+      "surfaceColor": "#000000",
       "placeholder": "/templates/laptop-front/placeholder.webp",
       "thumb": {
         "src": "/templates/laptop-front/thumb.webp",
@@ -224,6 +228,7 @@
         "width": 441,
         "height": 935
       },
+      "surfaceColor": "#000000",
       "placeholder": "/templates/phone-in-hand/placeholder.webp",
       "thumb": {
         "src": "/templates/phone-in-hand/thumb.webp",
@@ -270,6 +275,7 @@
         "width": 939,
         "height": 619
       },
+      "surfaceColor": "#000000",
       "placeholder": "/templates/tablet-on-table/placeholder.webp",
       "thumb": {
         "src": "/templates/tablet-on-table/thumb.webp",
@@ -316,6 +322,7 @@
         "width": 531,
         "height": 1485
       },
+      "surfaceColor": "#000000",
       "placeholder": "/templates/phone-tilted/placeholder.webp",
       "thumb": {
         "src": "/templates/phone-tilted/thumb.webp",
@@ -362,6 +369,7 @@
         "width": 1240,
         "height": 554
       },
+      "surfaceColor": "#ffffff",
       "placeholder": "/templates/street-billboard/placeholder.webp",
       "thumb": {
         "src": "/templates/street-billboard/thumb.webp",
@@ -408,6 +416,7 @@
         "width": 436,
         "height": 847
       },
+      "surfaceColor": "#000000",
       "placeholder": "/templates/phone-on-desk/placeholder.webp",
       "thumb": {
         "src": "/templates/phone-on-desk/thumb.webp",
@@ -454,6 +463,7 @@
         "width": 662,
         "height": 972
       },
+      "surfaceColor": "#ffffff",
       "placeholder": "/templates/framed-poster/placeholder.webp",
       "thumb": {
         "src": "/templates/framed-poster/thumb.webp",
@@ -500,6 +510,7 @@
         "width": 696,
         "height": 405
       },
+      "surfaceColor": "#ffffff",
       "placeholder": "/templates/business-card/placeholder.webp",
       "thumb": {
         "src": "/templates/business-card/thumb.webp",
@@ -546,6 +557,7 @@
         "width": 1076,
         "height": 660
       },
+      "surfaceColor": "#ffffff",
       "placeholder": "/templates/postcard/placeholder.webp",
       "thumb": {
         "src": "/templates/postcard/thumb.webp",
@@ -592,6 +604,7 @@
         "width": 687,
         "height": 957
       },
+      "surfaceColor": "#ffffff",
       "placeholder": "/templates/flyer-in-hand/placeholder.webp",
       "thumb": {
         "src": "/templates/flyer-in-hand/thumb.webp",
@@ -638,6 +651,7 @@
         "width": 812,
         "height": 1153
       },
+      "surfaceColor": "#ffffff",
       "placeholder": "/templates/poster-on-wall/placeholder.webp",
       "thumb": {
         "src": "/templates/poster-on-wall/thumb.webp",
@@ -684,6 +698,7 @@
         "width": 749,
         "height": 821
       },
+      "surfaceColor": "#ffffff",
       "placeholder": "/templates/magazine/placeholder.webp",
       "thumb": {
         "src": "/templates/magazine/thumb.webp",
@@ -730,6 +745,7 @@
         "width": 620,
         "height": 1025
       },
+      "surfaceColor": "#ffffff",
       "placeholder": "/templates/hardcover-book/placeholder.webp",
       "thumb": {
         "src": "/templates/hardcover-book/thumb.webp",
@@ -776,6 +792,7 @@
         "width": 582,
         "height": 853
       },
+      "surfaceColor": "#ffffff",
       "placeholder": "/templates/paperback-in-hand/placeholder.webp",
       "thumb": {
         "src": "/templates/paperback-in-hand/thumb.webp",
@@ -822,6 +839,7 @@
         "width": 667,
         "height": 665
       },
+      "surfaceColor": "#ffffff",
       "placeholder": "/templates/record-sleeve/placeholder.webp",
       "thumb": {
         "src": "/templates/record-sleeve/thumb.webp",
@@ -868,6 +886,7 @@
         "width": 605,
         "height": 1201
       },
+      "surfaceColor": "#ffffff",
       "placeholder": "/templates/menu-card/placeholder.webp",
       "thumb": {
         "src": "/templates/menu-card/thumb.webp",
@@ -914,6 +933,7 @@
         "width": 487,
         "height": 482
       },
+      "surfaceColor": "#ffffff",
       "placeholder": "/templates/instant-photo/placeholder.webp",
       "thumb": {
         "src": "/templates/instant-photo/thumb.webp",
@@ -960,6 +980,7 @@
         "width": 578,
         "height": 789
       },
+      "surfaceColor": "#ffffff",
       "placeholder": "/templates/greeting-card/placeholder.webp",
       "thumb": {
         "src": "/templates/greeting-card/thumb.webp",
@@ -1006,6 +1027,7 @@
         "width": 784,
         "height": 1108
       },
+      "surfaceColor": "#ffffff",
       "placeholder": "/templates/letter-on-desk/placeholder.webp",
       "thumb": {
         "src": "/templates/letter-on-desk/thumb.webp",
@@ -1052,6 +1074,7 @@
         "width": 1066,
         "height": 580
       },
+      "surfaceColor": "#ffffff",
       "placeholder": "/templates/envelope/placeholder.webp",
       "thumb": {
         "src": "/templates/envelope/thumb.webp",
@@ -1098,6 +1121,7 @@
         "width": 613,
         "height": 814
       },
+      "surfaceColor": "#ffffff",
       "placeholder": "/templates/notebook/placeholder.webp",
       "thumb": {
         "src": "/templates/notebook/thumb.webp",
@@ -1144,6 +1168,7 @@
         "width": 446,
         "height": 762
       },
+      "surfaceColor": "#ffffff",
       "placeholder": "/templates/product-box/placeholder.webp",
       "thumb": {
         "src": "/templates/product-box/thumb.webp",
@@ -1190,6 +1215,7 @@
         "width": 876,
         "height": 677
       },
+      "surfaceColor": "#c69870",
       "placeholder": "/templates/shipping-box/placeholder.webp",
       "thumb": {
         "src": "/templates/shipping-box/thumb.webp",
@@ -1236,6 +1262,7 @@
         "width": 738,
         "height": 639
       },
+      "surfaceColor": "#c69870",
       "placeholder": "/templates/pizza-box/placeholder.webp",
       "thumb": {
         "src": "/templates/pizza-box/thumb.webp",
@@ -1282,6 +1309,7 @@
         "width": 520,
         "height": 732
       },
+      "surfaceColor": "#ffffff",
       "placeholder": "/templates/shopping-bag/placeholder.webp",
       "thumb": {
         "src": "/templates/shopping-bag/thumb.webp",
@@ -1328,6 +1356,7 @@
         "width": 451,
         "height": 582
       },
+      "surfaceColor": "#f0eff3",
       "placeholder": "/templates/t-shirt/placeholder.webp",
       "thumb": {
         "src": "/templates/t-shirt/thumb.webp",
@@ -1374,6 +1403,7 @@
         "width": 541,
         "height": 454
       },
+      "surfaceColor": "#e8e0d2",
       "placeholder": "/templates/tote-bag/placeholder.webp",
       "thumb": {
         "src": "/templates/tote-bag/thumb.webp",
@@ -1420,6 +1450,7 @@
         "width": 712,
         "height": 1036
       },
+      "surfaceColor": "#ffffff",
       "placeholder": "/templates/canvas-print/placeholder.webp",
       "thumb": {
         "src": "/templates/canvas-print/thumb.webp",
@@ -1466,6 +1497,7 @@
         "width": 810,
         "height": 490
       },
+      "surfaceColor": "#ffffff",
       "placeholder": "/templates/framed-print-landscape/placeholder.webp",
       "thumb": {
         "src": "/templates/framed-print-landscape/thumb.webp",
@@ -1512,6 +1544,7 @@
         "width": 817,
         "height": 793
       },
+      "surfaceColor": "#ffffff",
       "placeholder": "/templates/cushion/placeholder.webp",
       "thumb": {
         "src": "/templates/cushion/thumb.webp",
@@ -1558,6 +1591,7 @@
         "width": 1277,
         "height": 831
       },
+      "surfaceColor": "#ffffff",
       "placeholder": "/templates/rug/placeholder.webp",
       "thumb": {
         "src": "/templates/rug/thumb.webp",
@@ -1604,6 +1638,7 @@
         "width": 1337,
         "height": 225
       },
+      "surfaceColor": "#ffffff",
       "placeholder": "/templates/shop-sign/placeholder.webp",
       "thumb": {
         "src": "/templates/shop-sign/thumb.webp",
@@ -1650,6 +1685,7 @@
         "width": 473,
         "height": 742
       },
+      "surfaceColor": "#ffffff",
       "placeholder": "/templates/sidewalk-sign/placeholder.webp",
       "thumb": {
         "src": "/templates/sidewalk-sign/thumb.webp",
@@ -1696,6 +1732,7 @@
         "width": 508,
         "height": 1292
       },
+      "surfaceColor": "#ffffff",
       "placeholder": "/templates/roll-up-banner/placeholder.webp",
       "thumb": {
         "src": "/templates/roll-up-banner/thumb.webp",
@@ -1742,6 +1779,7 @@
         "width": 315,
         "height": 569
       },
+      "surfaceColor": "#ffffff",
       "placeholder": "/templates/bus-shelter/placeholder.webp",
       "thumb": {
         "src": "/templates/bus-shelter/thumb.webp",
@@ -1788,6 +1826,7 @@
         "width": 641,
         "height": 1323
       },
+      "surfaceColor": "#ffffff",
       "placeholder": "/templates/building-banner/placeholder.webp",
       "thumb": {
         "src": "/templates/building-banner/thumb.webp",
@@ -1834,6 +1873,7 @@
         "width": 1073,
         "height": 452
       },
+      "surfaceColor": "#ffffff",
       "placeholder": "/templates/box-truck/placeholder.webp",
       "thumb": {
         "src": "/templates/box-truck/thumb.webp",
@@ -1880,6 +1920,7 @@
         "width": 861,
         "height": 1364
       },
+      "surfaceColor": "#ffffff",
       "placeholder": "/templates/hardcover-book-cutout/placeholder.webp",
       "thumb": {
         "src": "/templates/hardcover-book-cutout/thumb.webp",
@@ -1926,6 +1967,7 @@
         "width": 885,
         "height": 1228
       },
+      "surfaceColor": "#ffffff",
       "placeholder": "/templates/magazine-cutout/placeholder.webp",
       "thumb": {
         "src": "/templates/magazine-cutout/thumb.webp",
@@ -1972,6 +2014,7 @@
         "width": 1286,
         "height": 599
       },
+      "surfaceColor": "#ffffff",
       "placeholder": "/templates/business-card-cutout/placeholder.webp",
       "thumb": {
         "src": "/templates/business-card-cutout/thumb.webp",
@@ -2018,6 +2061,7 @@
         "width": 859,
         "height": 980
       },
+      "surfaceColor": "#ffffff",
       "placeholder": "/templates/record-sleeve-cutout/placeholder.webp",
       "thumb": {
         "src": "/templates/record-sleeve-cutout/thumb.webp",
@@ -2064,6 +2108,7 @@
         "width": 638,
         "height": 891
       },
+      "surfaceColor": "#ffffff",
       "placeholder": "/templates/greeting-card-cutout/placeholder.webp",
       "thumb": {
         "src": "/templates/greeting-card-cutout/thumb.webp",
@@ -2110,6 +2155,7 @@
         "width": 523,
         "height": 923
       },
+      "surfaceColor": "#ffffff",
       "placeholder": "/templates/product-box-cutout/placeholder.webp",
       "thumb": {
         "src": "/templates/product-box-cutout/thumb.webp",
@@ -2156,6 +2202,7 @@
         "width": 822,
         "height": 1025
       },
+      "surfaceColor": "#ffffff",
       "placeholder": "/templates/shopping-bag-cutout/placeholder.webp",
       "thumb": {
         "src": "/templates/shopping-bag-cutout/thumb.webp",
@@ -2202,6 +2249,7 @@
         "width": 490,
         "height": 664
       },
+      "surfaceColor": "#e9e9eb",
       "placeholder": "/templates/t-shirt-cutout/placeholder.webp",
       "thumb": {
         "src": "/templates/t-shirt-cutout/thumb.webp",
@@ -2248,6 +2296,7 @@
         "width": 768,
         "height": 632
       },
+      "surfaceColor": "#ebe1d4",
       "placeholder": "/templates/tote-bag-cutout/placeholder.webp",
       "thumb": {
         "src": "/templates/tote-bag-cutout/thumb.webp",
@@ -2294,6 +2343,7 @@
         "width": 613,
         "height": 1337
       },
+      "surfaceColor": "#ffffff",
       "placeholder": "/templates/roll-up-banner-cutout/placeholder.webp",
       "thumb": {
         "src": "/templates/roll-up-banner-cutout/thumb.webp",

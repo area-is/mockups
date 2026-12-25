@@ -17,7 +17,7 @@ import sharp, { type Sharp } from "sharp";
 
 import { composite, estimateAspect, quadSize, type Pixels } from "../app/lib/compositor/index.ts";
 import type { TemplateManifest, TemplateRecord } from "../app/lib/templates.ts";
-import { templates } from "../templates/templates.config.ts";
+import { surfaceColorOf, templates } from "../templates/templates.config.ts";
 import { keyOut } from "./keying.ts";
 
 const root = fileURLToPath(new URL("..", import.meta.url));
@@ -243,6 +243,7 @@ async function build(def: (typeof templates)[number], index: number): Promise<Te
     quad: keyed.quad.map((p) => [p.x, p.y]) as TemplateRecord["quad"],
     aspect: Math.round(aspect * 10000) / 10000,
     surface,
+    surfaceColor: surfaceColorOf(def),
     placeholder: url("placeholder.webp"),
     thumb: { src: url("thumb.webp"), width: thumb.width, height: thumb.height },
   };

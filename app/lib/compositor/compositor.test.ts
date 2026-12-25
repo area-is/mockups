@@ -7,6 +7,7 @@ import {
   estimateAspect,
   fitContent,
   invert,
+  movableAxes,
   unitSquareToQuad,
   type Pixels,
   type Quad,
@@ -58,6 +59,16 @@ test("fitContent crops for cover and letterboxes for contain", () => {
   assert.deepEqual(fitContent(200, 100, 1, "contain", 0.5, 0.5), { x: 0, y: -50, width: 200, height: 200 });
   assert.deepEqual(fitContent(200, 100, 1, "fill", 0.5, 0.5), { x: 0, y: 0, width: 200, height: 100 });
   assert.equal(fitContent(200, 100, 1, "cover", 0, 0.5).x, 0);
+});
+
+test("movableAxes reports only the axes that have room to move", () => {
+  const surface = { width: 100, height: 100 };
+  // A wide design on a square surface is cropped at the sides, or letterboxed above and below.
+  assert.deepEqual(movableAxes({ width: 200, height: 100 }, surface, 1, "cover"), { x: true, y: false });
+  assert.deepEqual(movableAxes({ width: 200, height: 100 }, surface, 1, "contain"), { x: false, y: true });
+  assert.deepEqual(movableAxes({ width: 200, height: 100 }, surface, 1, "fill"), { x: false, y: false });
+  // A design that is off by less than a pixel of the surface has nowhere to go.
+  assert.deepEqual(movableAxes({ width: 1001, height: 1000 }, surface, 1, "cover"), { x: false, y: false });
 });
 
 test("composite adds content where the matte allows and leaves the rest of the scene alone", () => {

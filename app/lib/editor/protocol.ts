@@ -21,7 +21,9 @@ export type WorkerRequest =
   | { id: number; type: "export"; options: RenderOptions; format: ExportFormat };
 
 export type WorkerResponse =
-  | { id: number; type: "done" }
+  | { id: number; type: "loaded" }
+  /** The size of the design now in place, as decoded. */
+  | { id: number; type: "content"; width: number; height: number }
   | { id: number; type: "rendered"; width: number; height: number; pixels: ArrayBuffer }
   | { id: number; type: "exported"; blob: Blob }
   | { id: number; type: "error"; message: string };
