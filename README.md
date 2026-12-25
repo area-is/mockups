@@ -52,13 +52,20 @@ npm run templates:build -- --debug out/
 
 `--debug` writes the detected corners drawn over each source photo, so a new template can be checked by eye. If the corners come out in the wrong order for a surface that is not upright in the photo, set `rotate` on the definition; if the estimated aspect ratio is off, set `aspect`.
 
+Set `surfaceColor` on a definition to the colour of the bare material, such as a T-shirt's fabric. It shows behind transparent designs and beside designs that do not fill the mockup area. Without it, screens are black and everything else is white.
+
 Use the `magenta` key colour for scenes that naturally contain green, such as plants or trees.
 
 ## Design
 
 - All text is Inter (self-hosted through `@fontsource-variable/inter`) at one size, 16px, with tightened letter spacing. Hierarchy comes from weight, colour and position, so avoid adding font-size utilities.
 - Every block sits on the 12-column `page-grid` utility defined in [`app/app.css`](app/app.css) (4 columns below 1024px). Labels take columns 1–3 and content takes 4–12.
+- The template preview, and on large screens the download button, stay in view while the editor's controls scroll.
 - No cards, borders or tinted panels. The one exception is the checkerboard behind cutouts, in the gallery and the editor, which shows where they are transparent.
+
+## Site address
+
+`SITE_URL` in [`app/lib/site.ts`](app/lib/site.ts) is the production address. Canonical links, share previews, `robots.txt` and `sitemap.xml` are built from it, so change it when the site moves to its own domain.
 
 ## Project layout
 
