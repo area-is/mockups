@@ -18,8 +18,8 @@ let content: Pixels | null = null;
 async function decode(source: string | Blob, maxEdge = Infinity): Promise<Pixels> {
   let blob: Blob;
   if (typeof source === "string") {
-    const response = await fetch(source);
-    if (!response.ok) throw new Error(`Could not load ${source} (${response.status}).`);
+    const response = await fetch(source).catch(() => null);
+    if (!response?.ok) throw new Error("The template could not be loaded. Check your connection and reload the page.");
     blob = await response.blob();
   } else {
     blob = source;
@@ -68,11 +68,13 @@ async function handle(request: WorkerRequest): Promise<{ response: WorkerRespons
         decode(template.matte.src),
         decode(template.placeholder),
       ]);
-      return { response: { id, type: "done" } };
+      return { response: { id, type: "loaded" } };
     }
     case "content": {
       content = request.image ? await decode(request.image, MAX_CONTENT_EDGE) : null;
-      return { response: { id, type: "done" } };
+      const design = content ?? placeholder;
+      if (!design) throw new Error("The template has not finished loading.");
+      return { response: { id, type: "content", width: design.width, height: design.height } };
     }
     case "render": {
       const result = render(request.options);

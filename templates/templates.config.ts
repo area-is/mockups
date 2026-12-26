@@ -42,6 +42,13 @@ export interface TemplateDefinition {
    * mockup can be placed on anything. Exports keep the transparency.
    */
   transparent?: boolean;
+  /**
+   * Colour of the bare mockup area, as `#rrggbb`. It shows through transparent
+   * parts of a design and in the bars beside one that does not fill the area,
+   * so match the material around it. Black for screens and white for
+   * everything else unless set.
+   */
+  surfaceColor?: `#${string}`;
   /** Override the estimated aspect ratio (width / height) of the surface. */
   aspect?: number;
   /**
@@ -55,6 +62,11 @@ export const KEY_COLORS: Record<KeyColor, { name: string; hex: string }> = {
   green: { name: "chroma-key green", hex: "#00FF00" },
   magenta: { name: "chroma-key magenta", hex: "#FF00FF" },
 };
+
+const SCREENS: ReadonlySet<TemplateCategory> = new Set(["phone", "laptop", "tablet"]);
+
+export const surfaceColorOf = (def: TemplateDefinition): string =>
+  def.surfaceColor ?? (SCREENS.has(def.category) ? "#000000" : "#ffffff");
 
 /** The full prompt sent to the image model for a definition. */
 export function buildPrompt(def: TemplateDefinition): string {
@@ -360,6 +372,7 @@ export const templates: TemplateDefinition[] = [
     category: "packaging",
     size: "1536x1024",
     key: "green",
+    surfaceColor: "#c69870",
     surface: "large front side of the box",
     prompt:
       "A single closed brown corrugated cardboard shipping box standing on a plain, pale concrete floor against a plain, empty, white wall, seen at a three-quarter angle from slightly above. There is no tape, label or printing on the box. Nothing else is in the frame.",
@@ -371,6 +384,7 @@ export const templates: TemplateDefinition[] = [
     category: "packaging",
     size: "1024x1024",
     key: "green",
+    surfaceColor: "#c69870",
     surface: "top of the pizza box lid",
     prompt:
       "A single closed square cardboard pizza box lying on a plain white table, photographed from above at a slight angle and rotated a few degrees, casting a soft shadow. The sides of the box are plain brown cardboard. Nothing else is in the frame.",
@@ -393,6 +407,7 @@ export const templates: TemplateDefinition[] = [
     category: "apparel",
     size: "1024x1536",
     key: "green",
+    surfaceColor: "#f0eff3",
     surface: "rectangular print area on the front of the T-shirt",
     prompt:
       "A single plain white crew-neck T-shirt laid perfectly flat and smooth on a plain, light grey surface, photographed from directly above, with a large rectangular print area centred on the chest. Nothing else is in the frame.",
@@ -404,6 +419,7 @@ export const templates: TemplateDefinition[] = [
     category: "apparel",
     size: "1024x1536",
     key: "green",
+    surfaceColor: "#e8e0d2",
     surface: "rectangular print area on the front of the tote bag",
     prompt:
       "A single natural off-white canvas tote bag hanging by its handles from a small black hook on a plain, empty, light grey wall, seen straight on, with a large rectangular print area in the middle of its front. Nothing else is in the frame.",
@@ -609,6 +625,7 @@ export const templates: TemplateDefinition[] = [
     category: "apparel",
     size: "1024x1536",
     key: "green",
+    surfaceColor: "#e9e9eb",
     transparent: true,
     surface: "rectangular print area on the front of the T-shirt",
     prompt:
@@ -621,6 +638,7 @@ export const templates: TemplateDefinition[] = [
     category: "apparel",
     size: "1024x1536",
     key: "green",
+    surfaceColor: "#ebe1d4",
     transparent: true,
     surface: "rectangular print area on the front of the tote bag",
     prompt:

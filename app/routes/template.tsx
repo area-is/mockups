@@ -3,6 +3,7 @@ import { data } from "react-router";
 import { MockupEditor } from "~/components/MockupEditor";
 import { summarize, TemplateGrid } from "~/components/TemplateGrid";
 import { getTemplate, listTemplates } from "~/data/templates.server";
+import { pageMeta } from "~/lib/meta";
 import { SITE_NAME } from "~/lib/site";
 
 import type { Route } from "./+types/template";
@@ -21,13 +22,12 @@ export function meta({ loaderData }: Route.MetaArgs) {
   const { template } = loaderData;
   const title = `${template.title} mockup, free | ${SITE_NAME}`;
   const description = `${template.description} Add your own image and download the mockup as a PNG, free and without signing up.`;
-  return [
-    { title },
-    { name: "description", content: description },
-    { property: "og:title", content: title },
-    { property: "og:description", content: description },
-    { property: "og:type", content: "website" },
-  ];
+  return pageMeta({
+    title,
+    description,
+    path: `/templates/${template.slug}`,
+    image: { ...template.thumb, alt: `${template.title} mockup` },
+  });
 }
 
 export default function Template({ loaderData }: Route.ComponentProps) {

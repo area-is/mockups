@@ -70,6 +70,8 @@ export function ErrorBoundary({ error }: Route.ErrorBoundaryProps) {
 
   return (
     <main className="page-grid py-16">
+      {/* The pages' own titles are not rendered when an error takes their place. */}
+      <title>{`${heading} | ${SITE_NAME}`}</title>
       <div className="col-span-4 lg:col-span-6 lg:col-start-4">
         <h1 className="font-medium">{heading}</h1>
         <p>{details}</p>

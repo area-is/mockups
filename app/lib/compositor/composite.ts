@@ -61,6 +61,23 @@ export function fitContent(
   return { x: (contentWidth - width) * alignX, y: (contentHeight - height) * alignY, width, height };
 }
 
+interface Size {
+  width: number;
+  height: number;
+}
+
+/**
+ * Which axes `alignX` and `alignY` have a visible effect on: those where the
+ * content is cropped or letterboxed by at least one pixel of the surface.
+ */
+export function movableAxes(content: Size, surface: Size, aspect: number, fit: Fit): { x: boolean; y: boolean } {
+  const rect = fitContent(content.width, content.height, aspect, fit, 0, 0);
+  return {
+    x: (Math.abs(content.width - rect.width) / rect.width) * surface.width >= 1,
+    y: (Math.abs(content.height - rect.height) / rect.height) * surface.height >= 1,
+  };
+}
+
 /** Halves an image by averaging 2×2 blocks (alpha-weighted). */
 function halve(src: Pixels): Pixels {
   const width = Math.max(1, src.width >> 1);

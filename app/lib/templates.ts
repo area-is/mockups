@@ -30,6 +30,8 @@ export interface TemplateRecord {
   aspect: number;
   /** Size of the surface as it appears in the scene, in pixels: its longest edges. */
   surface: { width: number; height: number };
+  /** Colour of the bare surface, `#rrggbb`: the default behind transparent designs and in letterbox bars. */
+  surfaceColor: string;
   /** Default design, already at the surface's aspect ratio. */
   placeholder: string;
   thumb: { src: string; width: number; height: number };

@@ -3,6 +3,9 @@ import type { ExportFormat, RenderOptions, WorkerRequest, WorkerResponse } from 
 
 type Outgoing = WorkerRequest extends infer R ? (R extends { id: number } ? Omit<R, "id"> : never) : never;
 
+/** Rejects whatever was still running when a renderer was disposed. Not a failure to report. */
+export class DisposedError extends Error {}
+
 /** Promise-based handle on a render worker bound to one template. */
 export class Renderer {
   private worker: Worker;
@@ -46,6 +49,7 @@ export class Renderer {
   }
 
   private send(message: Outgoing): Promise<WorkerResponse> {
+    if (this.disposed) return Promise.reject(new DisposedError("The renderer has been disposed."));
     const id = this.nextId++;
     return new Promise((resolve, reject) => {
       this.pending.set(id, { resolve, reject });
@@ -53,9 +57,11 @@ export class Renderer {
     });
   }
 
-  /** Sets the design to show; `null` restores the template's placeholder. */
-  async setContent(image: Blob | null): Promise<void> {
-    await this.send({ type: "content", image });
+  /** Sets the design to show, or restores the placeholder with `null`, and returns the design's size. */
+  async setContent(image: Blob | null): Promise<{ width: number; height: number }> {
+    const response = await this.send({ type: "content", image });
+    if (response.type !== "content") throw new Error("Unexpected reply from the render worker.");
+    return { width: response.width, height: response.height };
   }
 
   async render(options: RenderOptions): Promise<ImageData> {
@@ -99,6 +105,9 @@ export class Renderer {
     this.onFrame = null;
     this.onError = null;
     this.worker.terminate();
+    // The worker will never answer these, so settle them here.
+    const error = new DisposedError("The renderer has been disposed.");
+    for (const entry of this.pending.values()) entry.reject(error);
     this.pending.clear();
   }
 }
